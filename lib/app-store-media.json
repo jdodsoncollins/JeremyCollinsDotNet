@@ -1,206 +1,234 @@
 {
   "codable": {
     "appStore": "https://apps.apple.com/us/app/codable/id1324741659",
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-11-29",
     "icon": {
-      "src": "/apps/codable-icon.webp?v=ac4c455e16",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/c6/2c/78c62cfe-c41a-cbe5-dcc7-0c8646c54065/Placeholder.mill/512x512bb.webp",
+      "src": "/apps/codable-icon.webp?v=059794e2ca",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/26/80/e02680a7-e42c-cc51-5262-3af358ec7240/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.webp",
       "width": 512,
       "height": 512
     },
     "screenshots": [
       {
-        "src": "/apps/codable-1.webp?v=361354a5ca",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/a3/b3/e2a3b34e-c379-cf4c-9964-881a0966b11e/01-hero.png/1206x2622bb.webp",
+        "src": "/apps/codable-1.webp?v=6cd66efdf5",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/76/54/3676541d-3cd3-3b2a-fff7-6b5fb9730ca5/01-hero.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/codable-2.webp?v=5de31a6709",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/cc/f1/d8ccf1f3-c487-8524-fd94-0aaf00b7e4a9/02-hero.png/1206x2622bb.webp",
+        "src": "/apps/codable-2.webp?v=548015dab7",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/d7/20/c0d7201d-87a5-b9f7-7523-98558a74444d/02-hero.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/codable-3.webp?v=5c0a8fab61",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/34/90/7d3490b8-abe2-23c4-85f0-a153599ba529/03-hero.png/1206x2622bb.webp",
+        "src": "/apps/codable-3.webp?v=1915b67ae8",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/1f/06/3c1f06ff-9fce-3902-8cf1-c88566bf4001/03-hero.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/codable-4.webp?v=c7a1c82b6a",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/f2/b6/b6f2b62f-ae2b-35cb-e6f1-4a54b5d9b73c/04-hero.png/1206x2622bb.webp",
+        "src": "/apps/codable-4.webp?v=78bcdb2db3",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/cc/0f/f7cc0f5b-b8da-2954-ad8a-679094f81fc7/04-hero.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/codable-5.webp?v=3cffcc7346",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/11/56/a11156b6-b8f1-d3c3-0032-a8cb88b1c7de/05-hero.png/1206x2622bb.webp",
+        "src": "/apps/codable-5.webp?v=55bafa1893",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/32/e1/c932e1ba-e654-95cf-7ea1-a124a496a87b/05-hero.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/codable-6.webp?v=a9c2b2cba7",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/d5/81/afd581cd-a336-c45c-852f-109a7f104bd8/06-hero.png/1206x2622bb.webp",
+        "src": "/apps/codable-6.webp?v=18127851ed",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/58/92/8f/58928fc4-9ada-d274-0e10-5cddf1cda161/06-hero.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/codable-7.webp?v=1ffa449578",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/35/60/b9356067-c25e-b5e9-250d-792f18bb8779/07-hero.png/1206x2622bb.webp",
+        "src": "/apps/codable-7.webp?v=87761a2dac",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/84/9a/6a849a49-74d6-e97b-c34b-41876f7cd372/07-hero.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/codable-8.webp?v=8a9c42558f",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/34/97/81349768-e516-93cb-20a3-dfffba2cf7d5/08-hero.png/1206x2622bb.webp",
+        "src": "/apps/codable-8.webp?v=d53a15bb6a",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/56/c7/7956c703-80c3-9807-c38d-1b42755451b3/08-hero.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       }
-    ]
+    ],
+    "version": "2.5.0"
   },
   "taktung": {
     "appStore": "https://apps.apple.com/us/app/taktung-deployment-status/id6805738660",
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-11-29",
     "icon": {
-      "src": "/apps/taktung-icon.webp?v=9fd624a861",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/ce/66/2ece660f-e395-0d5b-377e-cf4bfa9b3af3/Placeholder.mill/512x512bb.webp",
+      "src": "/apps/taktung-icon.webp?v=e2cde1713a",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/af/23/37af2352-f351-2c0c-1373-000fb5c5e477/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.webp",
       "width": 512,
       "height": 512
     },
     "screenshots": [
       {
-        "src": "/apps/taktung-1.webp?v=435e133e12",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/64/4f/a8644f71-792f-0593-38d5-fd490575db77/01.png/1206x2622bb.webp",
+        "src": "/apps/taktung-1.webp?v=eb005fe83a",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/e5/3a/d4e53ae0-3efc-8d55-f350-ad280d62dd48/01.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/taktung-2.webp?v=7d509dc9c9",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/74/3b/73743b1d-7eb6-e99a-dbc4-bd19fbc6d42c/02.png/1206x2622bb.webp",
+        "src": "/apps/taktung-2.webp?v=7cb5e6be44",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/29/f2/8729f255-5901-5d45-8165-bf57a1e4b007/02.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/taktung-3.webp?v=a7cc7083a0",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/f4/a3/51f4a3f5-6c80-5638-4acd-21b4c7d3f81b/03.png/1206x2622bb.webp",
+        "src": "/apps/taktung-3.webp?v=3fcb8b7aff",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/f3/18/d8f318c9-414b-b38a-181e-5e71cc0f521d/03.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/taktung-4.webp?v=7683001903",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/89/67/d68967a1-a881-ead6-250e-ac76544c47f9/04.png/1206x2622bb.webp",
+        "src": "/apps/taktung-4.webp?v=e22d6296d4",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/17/01/af17017a-7037-c8e7-29b1-49da5e167d76/04.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/taktung-5.webp?v=75fb48b871",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/b2/d3/e6b2d3e8-efc8-b664-1499-8339ffd116ac/05.png/1206x2622bb.webp",
+        "src": "/apps/taktung-5.webp?v=0600ef2a58",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/66/c8/9f66c81c-833c-1e3b-342d-e6845198e011/05.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/taktung-6.webp?v=3056b7efdd",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/14/fe/b514fe6e-f483-f88b-07b5-ecc4ff674673/06.png/1206x2622bb.webp",
+        "src": "/apps/taktung-6.webp?v=c561d1fccf",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/68/45/8d684553-b440-d868-76dd-470aaceecefc/06.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/taktung-7.webp?v=d92e300c3d",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/2e/6e/1d2e6e5c-4bc5-f855-7721-1a58843fce09/07.png/1206x2622bb.webp",
+        "src": "/apps/taktung-7.webp?v=18d8e7d83c",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a3/fc/c1a3fc3c-5727-6008-bddd-947bd1003bc3/07.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/taktung-8.webp?v=fda3da8aab",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/d1/ae/74d1aeb4-293f-40ad-1763-81fe6a9904ea/08.png/1206x2622bb.webp",
+        "src": "/apps/taktung-8.webp?v=dd5da39434",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/30/09/ae3009c2-63e8-81cb-707e-e996e7e17e3f/08.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
+      },
+      {
+        "src": "/apps/taktung-9.webp?v=8b30b6904d",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/52/9a/6b529aaf-ebce-63eb-9cf0-bda180b68fed/09.png/1206x2622bb.webp",
+        "width": 1206,
+        "height": 2620
       }
-    ]
+    ],
+    "version": "1.9.1"
   },
   "tabforge": {
     "appStore": "https://apps.apple.com/us/app/tabforge-code-keyboard/id6824056795",
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-11-29",
     "icon": {
-      "src": "/apps/tabforge-icon.webp?v=6021240071",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/87/fc/0987fc7d-8a75-1655-0ff5-fd7d8cf19b8c/Placeholder.mill/512x512bb.webp",
+      "src": "/apps/tabforge-icon.webp?v=e4ae5a4784",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/fa/38/68fa3804-dfcb-59bc-2a7d-d3b013445b8e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.webp",
       "width": 512,
       "height": 512
     },
     "screenshots": [
       {
-        "src": "/apps/tabforge-1.webp?v=d0d9ce402f",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/fe/8d/9cfe8dc5-173d-80e3-4e68-35e36773f26a/01.png/1206x2622bb.webp",
+        "src": "/apps/tabforge-1.webp?v=3c03aeb1c3",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/69/9b/65699b96-4745-f941-6462-aca205b2e3fe/01.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/tabforge-2.webp?v=56d1ef678c",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/d2/0c/8dd20ca6-7be2-fe77-671d-3f175f0bdc13/02.png/1206x2622bb.webp",
+        "src": "/apps/tabforge-2.webp?v=e74a7c7de5",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/82/5b/80825bd9-61f2-aba9-068e-e8635d627012/02.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/tabforge-3.webp?v=19cba50f78",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/cd/da/6ccddaf2-4f51-8841-fda0-17f0dc4cdc97/03.png/1206x2622bb.webp",
+        "src": "/apps/tabforge-3.webp?v=f5b6c04fad",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/77/61/1b776144-0950-0933-8bd1-539c8921902e/03.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/tabforge-4.webp?v=a156969747",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/59/31/6459317e-7b71-f3c6-f2a3-d769e07ced88/04.png/1206x2622bb.webp",
+        "src": "/apps/tabforge-4.webp?v=bfaa0babac",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/b7/47/d7b747bf-88e6-d23a-c164-1a875fc8a7e8/04.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/tabforge-5.webp?v=e8414b9d47",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/7f/ff/f27fff31-91ad-88c0-7f04-2c7fa52f8ef7/05.png/1206x2622bb.webp",
+        "src": "/apps/tabforge-5.webp?v=cbd7d38d66",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/74/96/f87496b6-e4c3-2bf7-1dc4-2cf5e5815245/05.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/tabforge-6.webp?v=d48ffeba31",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/43/6d/0f436dfc-9f3b-efe5-d38e-92cfacb04ec8/06.png/1206x2622bb.webp",
+        "src": "/apps/tabforge-6.webp?v=92907bc114",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/99/a9/e099a932-4ed8-21b6-9ac4-2894f043acc9/06.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       }
-    ]
+    ],
+    "version": "1.2.0"
   },
   "paperAndGrain": {
     "appStore": "https://apps.apple.com/us/app/paper-grain/id6821361967",
-    "checkedAt": "2026-10-20",
+    "checkedAt": "2026-11-29",
     "icon": {
-      "src": "/apps/paper-icon.webp?v=9f30e58ed9",
-      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/d6/12/61d612af-fc7d-73d0-b4e6-5cb05508ce33/Placeholder.mill/512x512bb.webp",
+      "src": "/apps/paper-icon.webp?v=47d2220965",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/f3/1c/08f31ccb-7b3d-168e-da24-9f3d0b343953/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.webp",
       "width": 512,
       "height": 512
     },
     "screenshots": [
       {
-        "src": "/apps/paper-1.webp?v=11b1f09152",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/5b/53/fc5b53b4-9f02-7657-4722-7a35b6f3869a/01-make-time-for-paper.png/1206x2622bb.webp",
+        "src": "/apps/paper-1.webp?v=9b3d4d34b9",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/c7/4b/1cc74b0c-cd8b-3193-d27b-0accf68b5c0d/01-crane.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/paper-2.webp?v=78d5b45ec5",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/a1/ab/f7a1ab0f-db41-21ad-0a0a-805da3a89d8c/02-a-gentle-beginning.png/1206x2622bb.webp",
+        "src": "/apps/paper-2.webp?v=3ea03ed612",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/c9/cb/95c9cb18-d726-b779-09fd-db7076e9d402/02-drag.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/paper-3.webp?v=373ae2fb3c",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/a4/2d/1ba42d70-8581-c8f5-a0b8-6200368f91f1/03-help-when-you-want-it.png/1206x2622bb.webp",
+        "src": "/apps/paper-3.webp?v=2f62d5363c",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/b1/2b/15b12b8d-df81-c62e-d518-447f8c3b7df3/03-half-open.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
       },
       {
-        "src": "/apps/paper-4.webp?v=ea894aa139",
-        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/4f/b8/5b4fb865-4e25-ad15-2dbf-46a90ef106dd/04-follow-your-curiosity.png/1206x2622bb.webp",
+        "src": "/apps/paper-4.webp?v=339eb3e3c8",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/42/7c/7c427c39-7f86-7b58-6df1-e13c3e9e7321/04-play.png/1206x2622bb.webp",
         "width": 1206,
-        "height": 2622
+        "height": 2620
+      },
+      {
+        "src": "/apps/paper-5.webp?v=61cfce0854",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/ea/37/e0ea37ea-af75-f5e0-f5ca-ee98dd653e03/05-lay-flat.png/1206x2622bb.webp",
+        "width": 1206,
+        "height": 2620
+      },
+      {
+        "src": "/apps/paper-6.webp?v=d3fecc22ce",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/59/4d/91594de9-22c2-e58a-0f6b-55566f09e9f5/06-starting-points.png/1206x2622bb.webp",
+        "width": 1206,
+        "height": 2620
+      },
+      {
+        "src": "/apps/paper-7.webp?v=1e2f51a8ee",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/f5/e6/bff5e6a1-384c-7515-79ea-ea9c5ea4d62e/07-snip.png/1206x2622bb.webp",
+        "width": 1206,
+        "height": 2620
       }
-    ]
+    ],
+    "version": "2.0.0"
   }
 }
