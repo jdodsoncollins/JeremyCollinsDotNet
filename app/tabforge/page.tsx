@@ -157,7 +157,7 @@ export default function TabForgePage() {
             </div>
             <div className={styles.editingGrid}>
               <div className={styles.editingImage}>
-                <AppScreenshot shot={app.screenshots[1]} />
+                <AppScreenshot shot={app.screenshots[3]} />
               </div>
               <div
                 className={styles.tools}
@@ -233,7 +233,7 @@ export default function TabForgePage() {
             </div>
             <div className={styles.layoutImages}>
               <AppScreenshotGallery
-                shots={[app.screenshots[4], app.screenshots[3]]}
+                shots={[app.screenshots[4], app.screenshots[2]]}
                 appName="TabForge"
                 variant="hero"
                 label="TabForge keyboard layouts and themes"
