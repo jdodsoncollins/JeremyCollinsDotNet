@@ -20,20 +20,24 @@ const taktungLabels = [
   "Appearance",
   "Production inspection",
   "Project tools",
+  "Analytics",
 ];
 const tabforgeLabels = [
   "Programming keyboard",
-  "Indentation",
   "Terminal controls",
   "Keyboard themes",
+  "Indentation",
   "Adaptive layouts",
   "Open source",
 ];
 const paperLabels = [
-  "Folding workspace",
-  "Guided lessons",
-  "Guidebook",
-  "Free Fold and library",
+  "Fold at your own pace",
+  "Drag a corner",
+  "Half-open folds",
+  "Watch it being made",
+  "Lay it flat",
+  "Starting points",
+  "Snip and unfold",
 ];
 
 export const APP_PRODUCTS = {
