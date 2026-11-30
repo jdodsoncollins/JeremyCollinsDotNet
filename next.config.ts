@@ -3,6 +3,9 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   images: {
+    // Next 16 rejects local images with query strings (used for cache-busting,
+    // e.g. /apps/codable-icon.webp?v=...) unless localPatterns allows them.
+    localPatterns: [{ pathname: "/**" }],
     remotePatterns: [
       {
         protocol: "https",
