@@ -8,7 +8,7 @@
         "width": 1200,
         "height": 862,
         "device": "iPhone Duo",
-        "label": "iPhone Duo \u2014 open",
+        "label": "iPhone Duo — open",
         "alt": "TabForge programming keyboard and Swift Playground on an open iPhone Duo.",
         "sourcePath": "docs/images/keyboard-duo-open.webp",
         "sha256": "221cb255f289d31ea10991267a01dbd978564eb4370a31a61d28218e07b31a75"
@@ -18,7 +18,7 @@
         "width": 1112,
         "height": 1458,
         "device": "iPhone Duo",
-        "label": "iPhone Duo \u2014 tabletop",
+        "label": "iPhone Duo — tabletop",
         "alt": "TabForge code editor and programming keys on an iPhone Duo in tabletop mode.",
         "sourcePath": "docs/images/keyboard-duo-tabletop.webp",
         "sha256": "498caca3ac1777ca85520d518f5a4ec34296f96a2b0e46524d053dc929a52fc8"
@@ -28,7 +28,7 @@
         "width": 990,
         "height": 1368,
         "device": "iPhone Duo",
-        "label": "iPhone Duo \u2014 closed",
+        "label": "iPhone Duo — closed",
         "alt": "TabForge programming keyboard on the outer display of a closed iPhone Duo.",
         "sourcePath": "docs/images/keyboard-duo-closed.webp",
         "sha256": "7b2608c69539539e4eb6d75c83ddc3e7dd726b0a1f4fc294ef6e0818f75f66ba"
@@ -44,30 +44,10 @@
         "width": 1600,
         "height": 1151,
         "device": "iPhone Duo",
-        "label": "iPhone Duo \u2014 paper workshop",
+        "label": "iPhone Duo — paper workshop",
         "alt": "Paper & Grain on an open iPhone Duo, with paper folding across the center guide and tools beside the workspace.",
         "sourcePath": "marketing/framed/duo/01-make-time-for-paper-device.png",
         "sha256": "54ff99a4d703adfb80af49a06313df2443d1cb857462195bb355110a8f739d9e"
-      },
-      {
-        "src": "/apps/paper-duo-guidebook.webp?v=0de47a4dc9",
-        "width": 1600,
-        "height": 1151,
-        "device": "iPhone Duo",
-        "label": "iPhone Duo \u2014 Guidebook",
-        "alt": "Paper & Grain Guidebook and folding diagrams on the inner display of an iPhone Duo.",
-        "sourcePath": "marketing/framed/duo/03-help-when-you-want-it-device.png",
-        "sha256": "0de47a4dc9315701efd8a4f1d1f2be5d3c741805a8427a8d8e6e1e87f8002231"
-      },
-      {
-        "src": "/apps/paper-duo-library.webp?v=a293f457ba",
-        "width": 1600,
-        "height": 1151,
-        "device": "iPhone Duo",
-        "label": "iPhone Duo \u2014 lessons and Free Fold",
-        "alt": "Paper & Grain lesson library and Free Fold on an open iPhone Duo.",
-        "sourcePath": "marketing/framed/duo/04-follow-your-curiosity-device.png",
-        "sha256": "a293f457ba596f570c6ef655d41fc0820b674ae4ff2c399fb49f1135efa4ea86"
       }
     ]
   }

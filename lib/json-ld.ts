@@ -132,7 +132,7 @@ export const paperAndGrainJsonLd = {
   url: `${SITE}${APP_PRODUCTS.paperAndGrain.detailHref}`,
   downloadUrl: APP_PRODUCTS.paperAndGrain.href,
   description:
-    "Close an iPhone Duo to fold the paper; device folding requires iOS 27.1 or later. A relaxing origami puzzle game for iPhone and iPad. Learn with eight lessons or explore Free Fold, then save editable creations. No timer or losing. Touch controls work without a folding device.",
+    "A calm origami game for iPhone and iPad. Drag a corner or an edge to fold, snip with the scissors, and tap Open to see what you made. Start from six finished pieces you can watch being made. No timer, score, ads, or account. On iPhone Duo, close the phone to fold along the hinge; device folding requires iOS 27.1 or later.",
   offers: {
     "@type": "Offer",
     price: "0",
@@ -182,7 +182,7 @@ export const faqJsonLd = {
       name: "What is Paper & Grain?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Paper & Grain is a free origami puzzle game for iPhone and iPad. Close an iPhone Duo to fold the paper; device folding requires iOS 27.1 or later. Learn through eight lessons or try your own shapes in Free Fold, with editable saved creations and no timer or losing. Requires iOS or iPadOS 26 or later. Touch controls work without a folding device.",
+        text: "Paper & Grain is a free, calm origami game for iPhone and iPad. Drag a corner or an edge to fold, snip with the scissors, and open the paper to see what you made, or start from six finished pieces such as a crane and a card box. There is no timer or score. Requires iOS or iPadOS 26 or later. On iPhone Duo, close the phone to fold along the hinge; device folding requires iOS 27.1 or later.",
       },
     },
     {

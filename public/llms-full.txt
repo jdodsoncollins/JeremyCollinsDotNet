@@ -50,7 +50,7 @@ Source: https://github.com/jdodsoncollins/TabForge
 
 ## Paper & Grain
 
-Paper & Grain is a relaxing origami puzzle game for iPhone and iPad. Close an iPhone Duo to fold the paper; device folding requires iOS 27.1 or later. Eight guided lessons teach creases and shapes. Free Fold starts with a blank sheet for folding, cutting, and pencil lines. View work in 3D, undo and redo, and save editable sheets to the gallery. There is no timer and no losing. All eight lessons and Free Fold are free. Requires iOS or iPadOS 26 or later. Touch controls work without a folding device.
+Paper & Grain is a calm origami game for iPhone and iPad. Drag a corner or an edge across a sheet on a warm wooden table, and the crease forms where the paper bends. Flaps rest at any angle, so pieces can stand up off the table. Snip with the scissors, then tap Open to unfold the pattern. Six Starting points (a crane, a card box, a dart plane, a cup, a snowflake and paper dolls) can be watched as they are made or folded step by step. Big Undo and Redo buttons; hold Undo to see every step. No timer, score, ads or account; an optional Tip Jar unlocks nothing. Requires iOS or iPadOS 26 or later. On iPhone Duo, close the phone to fold along the hinge; device folding requires iOS 27.1 or later.
 
 Details: https://jeremycollins.net/paper-and-grain
 
