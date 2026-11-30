@@ -20,10 +20,10 @@ const projects = [
     app: APP_PRODUCTS.paperAndGrain,
     kind: "paper",
     category: "Paper folding",
-    title: "Close your Duo. Make a fold.",
+    title: "Drag a corner. Make a fold.",
     description:
-      "Your iPhone Duo is a physical control for paper folding. Close it to crease the paper, then cut, draw, and explore eight lessons or Free Fold.",
-    features: ["Guided lessons & Free Fold", "Undo, redo & saved papers"],
+      "A calm origami game on a warm wooden table. Fold, snip, and open the paper, start from six finished pieces, or close your iPhone Duo to fold along the hinge.",
+    features: ["Six Starting points", "Big Undo & Redo"],
   },
   {
     app: APP_PRODUCTS.codable,
@@ -95,8 +95,8 @@ export function ProjectsSection() {
               <p className={styles.freeNote}>
                 {kind === "paper" ? (
                   <>
-                    Every lesson and Free Fold are free. Optional tips support
-                    the app. No ads, tracking, or subscriptions.
+                    Free, with no ads and no account. An optional Tip Jar
+                    supports the app and doesn’t unlock anything.
                   </>
                 ) : kind === "codable" || kind === "tabforge" ? (
                   <>

@@ -43,12 +43,12 @@ export default function PaperAndGrainSupport() {
             <br />
             support
           </h1>
-          <p>Help with lessons, folding gestures, saved papers, and sharing.</p>
+          <p>Help with folding, Starting points, saved papers, and sharing.</p>
           <p>
             Paper &amp; Grain is free for iPhone and iPad running iOS or iPadOS
-            26 or later. Its layouts and folding interactions are designed for
-            iPhone Duo. Every lesson and Free Fold are free. The optional Tip
-            Jar supports the app without unlocking features. There are no
+            26 or later. Touch controls work on any iPhone or iPad, and on
+            iPhone Duo you can also close the phone to fold. The optional Tip
+            Jar supports the app without unlocking anything. There are no
             accounts, ads, or subscriptions.
           </p>
         </div>
@@ -56,42 +56,41 @@ export default function PaperAndGrainSupport() {
           <section aria-labelledby="begin">
             <h2 id="begin">Where to begin</h2>
             <p>
-              Start with First Fold, the suggested lesson on the main menu. The
-              lesson pages and Guidebook take you through one movement at a
-              time. You can revisit any of the eight included lessons or choose
-              Free Fold to work on your own paper.
+              Open the app and start folding straight away: drag a corner or an
+              edge of the sheet to where it should land. Snip with the
+              scissors, then tap Open to see what you made.
             </p>
             <p>
-              Drag the controls card up to read more of a lesson, or down to
-              give the paper more room. You can open the Guidebook while you
-              work.
+              For ideas, open Starting points: a crane, a card box, a dart
+              plane, a cup, a snowflake, and paper dolls. Tap Play to watch one
+              being made, or step through it fold by fold. Fold it yourself at
+              any step and it becomes your own copy. Papers made with lessons in
+              earlier versions stay on your wall.
             </p>
           </section>
           <section aria-labelledby="gestures">
             <h2 id="gestures">Move the view and fold the paper</h2>
             <ul>
               <li>
-                Place two fingers on the wood. Pinch to zoom, slide both fingers
-                in the same direction to change the perspective, or twist to
-                rotate. You can rotate all the way around to see the underside.
+                Drag a corner or an edge of the sheet to where it should land.
+                The crease forms where the paper bends.
               </li>
               <li>
-                Drag one finger on the wood to position the paper across the
-                fold guide.
+                Pull a folded flap back toward its crease and it lifts with your
+                finger. Let go and it rests at any angle.
               </li>
               <li>
-                Pinch on the paper to fold or unfold. Let the fold settle before
-                starting the next crease.
+                Pinch or drag the wood to move and zoom.
               </li>
               <li>
-                In Position, pull one of the original sheet corners inward to
-                curl it, then release to settle a fold. To cancel the curl, move
-                back toward the corner where you started.
+                Tap Undo to step back, or hold it to see every step. If
+                something seems tricky, the app offers a hint or a short
+                demonstration.
               </li>
               <li>
-                On a supported Duo, line up the paper with the center guide
-                before folding the device. Device folding requires iOS 27.1 or
-                later. Touch gestures are also available.
+                On iPhone Duo, close the phone to fold the paper along the
+                hinge. Device folding requires iOS 27.1 or later and is
+                optional: everything also works with touch.
               </li>
             </ul>
           </section>
@@ -107,7 +106,7 @@ export default function PaperAndGrainSupport() {
           <section aria-labelledby="saved">
             <h2 id="saved">Saved papers and sharing</h2>
             <p>
-              The app saves completed edits on your device. Open Gallery to
+              The app saves completed edits on your device. Open your wall to
               return to a saved paper. If a save fails, keep the current paper
               open and retry the save. If an earlier save can be recovered, the
               app offers Open earlier save.
@@ -118,7 +117,7 @@ export default function PaperAndGrainSupport() {
               your paper unchanged.
             </p>
             <p>
-              The workshop and bundled lessons work offline. The app does not
+              Folding and the Starting points work offline. The app does not
               provide cloud sync. Exported images and system backups are
               separate from your local gallery.
             </p>

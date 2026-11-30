@@ -14,11 +14,11 @@ import styles from "@/app/paper-and-grain.module.css";
 const app = APP_PRODUCTS.paperAndGrain;
 
 export const metadata: Metadata = {
-  title: "Paper & Grain — Fold, cut, and draw on iPhone & iPad",
+  title: "Paper & Grain — A calm origami game for iPhone & iPad",
   description: app.description,
   alternates: { canonical: "/paper-and-grain" },
   openGraph: {
-    title: "Paper & Grain — Fold, cut, and draw",
+    title: "Paper & Grain — Fold paper at your own pace",
     description: app.description,
     url: "/paper-and-grain",
     type: "website",
@@ -75,7 +75,7 @@ export default function PaperAndGrainPage() {
           aria-label="Paper & Grain navigation"
         >
           <a href="#workshop">The workshop</a>
-          <a href="#lessons">Lessons</a>
+          <a href="#starting-points">Starting points</a>
           <Link href="/paper-and-grain/support">Help</Link>
         </nav>
         <Link href="/" className={styles.maker}>
@@ -85,11 +85,13 @@ export default function PaperAndGrainPage() {
       <main id="main-content">
         <section className={styles.hero} aria-labelledby="paper-title">
           <div className={styles.heroCopy}>
-            <h1 id="paper-title">Fold, cut, and draw</h1>
+            <h1 id="paper-title">Fold paper at your own pace</h1>
             <p className={styles.lead}>
-              Close your iPhone Duo to fold the paper.
+              A calm origami game on a warm wooden table.
             </p>
-            <p className={styles.duoNote}>Best on iPhone Duo.</p>
+            <p className={styles.duoNote}>
+              On iPhone Duo, close the phone to fold along the hinge.
+            </p>
             <div className={styles.heroActions}>
               <DownloadLink />
               <p className={styles.requirements}>
@@ -113,13 +115,14 @@ export default function PaperAndGrainPage() {
           </div>
           <div className={styles.heroDetails}>
             <p className={styles.intro}>
-              The device itself is your folding control. Follow a lesson or
-              explore Free Fold, with cutting, drawing, and touch controls for
-              iPhone and iPad. There’s no timer and no losing.
+              Drag a corner or an edge across the sheet, and the crease forms
+              where the paper bends. Flaps stay where you leave them, so what
+              you make can stand up off the table. There’s no timer, no score,
+              and nothing to lose.
             </p>
             <p className={styles.note}>
-              Every lesson and Free Fold are free. Optional tips support the
-              app. No ads, tracking, or subscriptions.
+              Free, with no ads and no account. An optional Tip Jar supports
+              the app and doesn’t unlock anything.
             </p>
           </div>
         </section>
@@ -132,8 +135,8 @@ export default function PaperAndGrainPage() {
           <div className={styles.sectionHeading}>
             <h2 id="workshop-title">A sheet of paper. Three ways to play.</h2>
             <p>
-              Warm wood, softly textured paper, and simple tools. Turn the sheet
-              in 3D to see what’s happening beneath a fold.
+              Warm light, washi paper colors, and a quiet room sound you can
+              switch off. Pinch or drag the wood to move and zoom.
             </p>
           </div>
           <div className={styles.workbench}>
@@ -145,23 +148,24 @@ export default function PaperAndGrainPage() {
               <li>
                 <h3>Fold</h3>
                 <p>
-                  Line up the paper with the center guide, then close your
-                  iPhone Duo to make a crease. You can also pinch a crease or
-                  pull a corner with touch controls.
+                  Drag a corner or an edge to where it should land. Pull a flap
+                  back toward its crease and it rests at any angle. On iPhone
+                  Duo, close the phone to fold along the hinge.
                 </p>
               </li>
               <li>
                 <h3>Cut</h3>
                 <p>
-                  Try a paper-cut shape. Fold the sheet, make a cut, and unfold
-                  it to see the result.
+                  Fold the sheet as many times as you like, snip a shape with
+                  the scissors, then tap Open to see the pattern you made.
                 </p>
               </li>
               <li>
-                <h3>Draw</h3>
+                <h3>Keep</h3>
                 <p>
-                  Add light pencil lines to your paper. Use Undo and Redo to
-                  revise your drawing.
+                  Sign a finished piece with a pencil line, keep it on your
+                  wall, or share it. Big Undo and Redo buttons let you try
+                  another idea.
                 </p>
               </li>
             </ul>
@@ -177,20 +181,20 @@ export default function PaperAndGrainPage() {
         </section>
 
         <section
-          id="lessons"
+          id="starting-points"
           className={styles.lessons}
-          aria-labelledby="lessons-title"
+          aria-labelledby="starting-points-title"
         >
           <div className={styles.lessonHeading}>
-            <h2 id="lessons-title">Begin with a single crease</h2>
+            <h2 id="starting-points-title">Start from a finished piece</h2>
             <dl className={styles.facts}>
               <div>
-                <dt>Eight lessons</dt>
-                <dd>A fold at a time</dd>
+                <dt>Six starting points</dt>
+                <dd>From a crane to paper dolls</dd>
               </div>
               <div>
-                <dt>Free Fold</dt>
-                <dd>Your own blank sheet</dd>
+                <dt>Play</dt>
+                <dd>Watch it being made</dd>
               </div>
               <div>
                 <dt>No timer</dt>
@@ -200,26 +204,28 @@ export default function PaperAndGrainPage() {
           </div>
           <div className={styles.lessonLedger}>
             <article className={styles.lessonEntry}>
-              <AppScreenshot shot={app.screenshots[1]} />
+              <AppScreenshot shot={app.screenshots[3]} />
               <div className={styles.lessonNotes}>
                 <p>
-                  Eight guided lessons move from a first fold to simple kites,
-                  folded letters, paper-cut shapes, and square-base studies.
+                  Open a crane, a card box, a dart plane, a cup, a snowflake, or
+                  paper dolls. Tap Play to watch it being made, or step through
+                  it fold by fold.
                 </p>
                 <p>
-                  Follow each step and its diagram. Bring the controls card up
-                  when you want to read, or move it down to give your paper more
-                  room.
+                  Fold it yourself at any step and it becomes your own copy to
+                  keep.
                 </p>
               </div>
             </article>
             <article className={styles.lessonEntry}>
-              <AppScreenshot shot={app.screenshots[2]} />
+              <AppScreenshot shot={app.screenshots[4]} />
               <div className={styles.lessonNotes}>
-                <h3>A guide beside your work</h3>
+                <h3>See how it was made</h3>
                 <p>
-                  Open the Guidebook whenever you need a reminder. Its diagrams
-                  explain the next movement alongside your paper.
+                  Pull the little box open by hand, or tap Open to lay it flat
+                  and see how one square became a box. If something seems
+                  tricky, gentle help appears with a hint or a short
+                  demonstration.
                 </p>
                 <Link
                   className={styles.textLink}
@@ -237,13 +243,13 @@ export default function PaperAndGrainPage() {
             <h2 id="free-fold-title">Or start with a blank sheet</h2>
             <div>
               <p>
-                Free Fold leaves the next move to you. Fold and unfold, turn the
-                paper over, cut a new shape, or add a few pencil lines.
+                Open the app and start folding straight away. Fold, snip with
+                the scissors, then tap Open to see what you made.
               </p>
               <p>
-                Save editable sheets in your gallery and come back to them
-                later. Undo a crease, try a different direction, and keep
-                exploring.
+                A sheet takes many folds, and holding Undo shows every step.
+                Spend a few quiet minutes folding, or see how far one sheet can
+                go.
               </p>
             </div>
           </div>
@@ -256,7 +262,7 @@ export default function PaperAndGrainPage() {
         >
           <div className={styles.sectionHeading}>
             <h2 id="screenshots-title">Inside the paper workshop</h2>
-            <p>See the workspace, guided lessons, and Guidebook.</p>
+            <p>See the table, Starting points, and the scissors.</p>
           </div>
           <div className={shared.duoGalleryBlock}>
             <h3 className={shared.galleryDeviceHeading}>iPhone Duo</h3>
@@ -290,7 +296,7 @@ export default function PaperAndGrainPage() {
                 </h2>
               </div>
               <p>
-                All eight lessons and Free Fold are included.
+                Every Starting point is included.
                 <br />
                 Pick a sheet and see what you can make.
               </p>
