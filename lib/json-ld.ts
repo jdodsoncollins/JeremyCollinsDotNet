@@ -174,7 +174,7 @@ export const faqJsonLd = {
       name: "What is TabForge?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "TabForge is a free, open-source programming keyboard for iPhone and iPad. It includes coding punctuation, indentation, snippets, and input profiles, without requesting Full Access.",
+        text: "TabForge is a free, open-source programming keyboard for iPhone and iPad. It includes coding punctuation, indentation, snippets, and input profiles, and works without Full Access.",
       },
     },
     {

@@ -6,12 +6,12 @@ import { TABFORGE_CREDITS, TABFORGE_NOTICES_HREF } from "@/lib/tabforge-credits"
 export const metadata: Metadata = {
   title: "TabForge Privacy Policy",
   description:
-    "Privacy policy for TabForge: Code Keyboard. TabForge collects no data. Learn what stays on your device, which features are optional, the bundled third-party word lists, and on-device voice recognition.",
+    "Privacy policy for TabForge: Code Keyboard. TabForge collects no data. Learn what stays on your device, how optional Full Access and its per-feature switches work, how dictation reaches the keyboard, and which third-party word lists are bundled.",
   alternates: { canonical: "/tabforge/privacy" },
   openGraph: {
     title: "TabForge Privacy Policy",
     description:
-      "TabForge collects no data. How it handles typing context, on-device storage, optional language features, keyboard permissions, and voice recognition.",
+      "TabForge collects no data. How it handles typing context, on-device storage, optional Full Access, dictation, and on-device voice recognition.",
     url: "/tabforge/privacy",
     type: "article",
   },
@@ -22,24 +22,25 @@ export default function TabForgePrivacyPolicy() {
     <AppDocument
       app="tabforge"
       title="TabForge Privacy Policy"
-      effectiveDate="November 10, 2026"
+      effectiveDate="December 3, 2026"
       jsonLd={tabforgePrivacyJsonLd}
     >
       <div>
         <p>
           TabForge: Code Keyboard is a keyboard extension and companion app for
-          programming, scripting, terminals, and remote desktops on iPhone and
-          iPad. This policy explains the information TabForge uses while you
-          type, what it stores locally, and how its optional features work.
+          programming, scripting, terminals, remote desktops, and everyday
+          typing on iPhone and iPad. This policy explains the information
+          TabForge uses while you type, what it stores locally, and how its
+          optional features work.
         </p>
         <p>
           TabForge&apos;s app and keyboard contain no analytics, advertising,
           account system, TabForge-operated networking service, or automatic
           diagnostic uploader. The optional companion Tip Jar uses Apple&apos;s
-          StoreKit service as described below. The keyboard does not transmit keystrokes,
-          surrounding text, snippets, swipe gestures, or spelling requests to a
-          TabForge server. The code is available for inspection under the
-          repository&apos;s{" "}
+          StoreKit service as described below. The keyboard does not transmit
+          keystrokes, surrounding text, snippets, swipe gestures, speech, or
+          spelling requests to a TabForge server or anyone else. The code is
+          available for inspection under the repository&apos;s{" "}
           <a
             href="https://github.com/jdodsoncollins/TabForge/blob/main/LICENSE"
             target="_blank"
@@ -55,6 +56,15 @@ export default function TabForgePrivacyPolicy() {
           remote-desktop services, Apple system features, external websites, or
           device backup providers, which have their own data practices.
         </p>
+        <p>
+          Version 2.0.0 adds an optional Full Access request with a separate
+          switch for each feature that uses it, a suggestion bar, a personal
+          word list, a Dictate key that hands off to the companion app, a Paste
+          key, optional dictation inside the keyboard, and an on-device
+          diagnostics report. Each is described below, with a note where
+          earlier versions differ. Nothing in 2.0.0 sends typing, speech, or
+          any other data off the device.
+        </p>
 
         <section>
           <h2>At a Glance</h2>
@@ -62,28 +72,38 @@ export default function TabForgePrivacyPolicy() {
             <li>
               <strong>Nothing is collected.</strong> TabForge has no servers,
               analytics, advertising, or accounts, and never sends your typing,
-              snippets, drafts, or usage information to the developer or third
-              parties. Text leaves only through the apps and shares you choose.
-              Its App Store privacy label is Data Not Collected.
+              snippets, drafts, speech, or usage information to the developer or
+              third parties. Text leaves only through the apps and shares you
+              choose. Its App Store privacy label is Data Not Collected.
+            </li>
+            <li>
+              <strong>Full Access is optional.</strong> From version 2.0.0 the
+              keyboard asks iOS for Full Access as an option. Typing, the
+              suggestion bar, autocorrect, swipe, snippets, shortcuts, themes,
+              and dictation through the companion app all work without it.
+              Allowing it turns nothing on: each feature that uses it has its own
+              switch, off until you turn it on. The keyboard makes no network
+              requests either way.
             </li>
             <li>
               <strong>What is saved stays on your device.</strong> Keyboard
-              preferences, custom snippets, the playground draft, and, only if
-              you turn on Learn my tap positions, average tap offsets for each
-              letter key. Each stays on the device, in the keyboard&apos;s or
-              app&apos;s own storage or in a container the two share there, and
-              is never uploaded. Device backups you set up may include it.
-            </li>
-            <li>
-              <strong>Language features are optional.</strong> Autocorrect,
-              swipe typing, and Learn my tap positions are off until you turn
-              them on in the keyboard&apos;s gear menu. Turning off Learn my tap
-              positions erases what it learned.
+              preferences, custom snippets, your word list, the playground
+              draft, and, only if you turn on Learn my tap positions, average
+              tap offsets for each letter key. Each stays on the device, in the
+              keyboard&apos;s or app&apos;s own storage or in a container the
+              two share there, and is never uploaded. Device backups you set up
+              may include it.
             </li>
             <li>
               <strong>Typing context is temporary.</strong> Text around the
-              cursor, the tap points of the word you are typing, and swipe
-              traces are used in memory on the device and never saved.
+              cursor, the tap points of the word you are typing, swipe traces,
+              and what the suggestion bar shows are used in memory on the device
+              and never saved.
+            </li>
+            <li>
+              <strong>Speech is recognized on the device.</strong> Dictation
+              and Voice to code require Apple&apos;s on-device recognition and
+              never fall back to a cloud service. Recordings are not saved.
             </li>
             <li>
               <strong>No network service of its own.</strong> The keyboard makes
@@ -101,9 +121,10 @@ export default function TabForgePrivacyPolicy() {
               iOS and the host app may expose limited text and field information
               to the keyboard through Apple&apos;s UITextDocumentProxy
               interface. TabForge uses that context on the device for editing,
-              indentation, completions, cursor movement, and optional spelling
-              correction. Host apps can limit or withhold context. TabForge does
-              not build a keystroke history or save the host document.
+              indentation, completions, suggestions, cursor movement, and
+              optional spelling correction. Host apps can limit or withhold
+              context. TabForge does not build a keystroke history or save the
+              host document.
             </p>
             <p>
               The optional swipe recognizer, autocorrect, and English
@@ -111,11 +132,24 @@ export default function TabForgePrivacyPolicy() {
               word frequencies, that are bundled in the app. TabForge does not
               download words or add your typing to these lists. To rank
               corrections, suggestions, and swipe matches, the keyboard also
-              reads words from the text the host app exposes around the cursor.
-              That list is kept only in memory and never saved. Gesture traces,
-              tap points, and alternatives are temporary; they are not uploaded
-              or used to train a model. Swipe recognition is experimental and
-              off by default.
+              reads names and words from the text the host app exposes around
+              the cursor. That list is kept only in memory and never saved.
+              Gesture traces, tap points, and alternatives are temporary; they
+              are not uploaded or used to train a model. Swipe recognition is
+              experimental and off by default.
+            </p>
+            <p>
+              The suggestion bar above the keys shows words, corrections, and
+              results worked out on the device from that same context. It can
+              use a bundled table of English word pairs to weigh the word before
+              the cursor and to offer a next word; the table is a fixed resource
+              built from published counts, and the keyboard does not learn pairs
+              from what you type. The bar also offers the result of arithmetic
+              typed before the cursor, the next stop of a snippet, a way to take
+              back a correction, and, when emoji shortcodes are turned on in
+              Labs, emoji matching a typed name. None of this is saved. The
+              optional Labs feature that enlarges the touch area of likely next
+              letters uses the same bundled lists.
             </p>
             <p>
               Optional English prose correction, off by default, uses
@@ -135,6 +169,10 @@ export default function TabForgePrivacyPolicy() {
               receives a memory warning. Normal operating-system memory
               management still applies; this is not a guarantee of secure memory
               erasure.
+            </p>
+            <p>
+              Version note: the suggestion bar and the word-pair table are new
+              in version 2.0.0.
             </p>
           </div>
         </section>
@@ -169,14 +207,14 @@ export default function TabForgePrivacyPolicy() {
           <h2>Information Saved on Your Device</h2>
           <div>
             <p>
-              TabForge deliberately saves the following information in local
-              preferences storage:
+              TabForge deliberately saves the following information on the
+              device:
             </p>
             <ul>
               <li>
-                <strong>Keyboard preferences:</strong> layout, profile, theme,
-                and editing choices in the keyboard extension&apos;s local
-                UserDefaults.
+                <strong>Keyboard preferences:</strong> layout, style, profile,
+                theme, and editing choices in the keyboard extension&apos;s
+                local UserDefaults.
               </li>
               <li>
                 <strong>Custom snippets:</strong> text you choose to save for
@@ -190,6 +228,32 @@ export default function TabForgePrivacyPolicy() {
                 writes it; the keyboard reads it.
               </li>
               <li>
+                <strong>Your word list and dictation replacements:</strong>{" "}
+                words the keyboard never corrects, and text to write when
+                dictation hears certain words. They are part of the settings
+                above, so they are kept in the keyboard&apos;s UserDefaults and,
+                when edited in the app, in the shared file.
+              </li>
+              <li>
+                <strong>Words added from the suggestion bar:</strong> words you
+                chose to add, in the keyboard extension&apos;s local
+                UserDefaults. They are copied to the shared container only if
+                you allow Full Access and turn on Save added words to the app.
+              </li>
+              <li>
+                <strong>A pending dictation request:</strong> a random number,
+                the time, and the host&apos;s document identifier, in the
+                keyboard extension&apos;s local UserDefaults, so dictated text
+                reaches the field that asked for it. It never contains text, and
+                it is removed when the text is used or discarded, or after five
+                minutes.
+              </li>
+              <li>
+                <strong>Dictated text waiting for the keyboard:</strong> one
+                file in the shared container, written by the app only when you
+                send dictated text to the keyboard. See Dictation below.
+              </li>
+              <li>
                 <strong>Learned tap offsets (optional, off by default):</strong>{" "}
                 the average tap offset and a capped tap count for each letter
                 key, in the keyboard extension&apos;s local UserDefaults, only
@@ -201,6 +265,13 @@ export default function TabForgePrivacyPolicy() {
                 it can be restored between launches.
               </li>
             </ul>
+            <p>
+              Only words you explicitly add are stored: by tapping the
+              bar&apos;s add suggestion for a word, by typing them in the app,
+              or by importing a words file you chose. The keyboard never adds
+              words by itself. The app also remembers whether Convert spoken
+              symbols to code is on for dictation.
+            </p>
             <p>
               The saved playground draft is separate from the keyboard&apos;s
               temporary typing context. Text entered or inserted into the
@@ -217,10 +288,10 @@ export default function TabForgePrivacyPolicy() {
             <p>Do not put secrets in drafts or snippets.</p>
             <p>
               These records use the iOS application sandbox, including the App
-              Group container, and the device&apos;s normal storage protections. TabForge does not add
-              separate encryption or password protection to drafts, snippets, or
-              preferences. Device backups and operating-system retention rules
-              may apply.
+              Group container, and the device&apos;s normal storage protections.
+              TabForge does not add separate encryption or password protection
+              to drafts, snippets, word lists, or preferences. Device backups and
+              operating-system retention rules may apply.
             </p>
           </div>
         </section>
@@ -230,12 +301,13 @@ export default function TabForgePrivacyPolicy() {
           <div>
             <p>
               Resetting keyboard preferences in the keyboard clears its current
-              settings and custom snippets, and turns Learn my tap positions off,
-              which erases learned tap offsets. It does not clear the playground
-              draft; delete or replace the playground text separately.
-              Resetting from the companion app&apos;s Playground keyboard resets
-              the shared copy, and the keyboard adopts that reset the next time
-              it opens, except for changes made in the keyboard after the reset.
+              settings, custom snippets, and the words added in the keyboard,
+              and turns Learn my tap positions off, which erases learned tap
+              offsets. It does not clear the playground draft; delete or replace
+              the playground text separately. Resetting from the companion
+              app&apos;s Playground keyboard resets the shared copy, and the
+              keyboard adopts that reset the next time it opens, except for
+              changes made in the keyboard after the reset.
             </p>
             <p>
               An update retains an existing keyboard-local settings record when
@@ -260,74 +332,162 @@ export default function TabForgePrivacyPolicy() {
           <h2>Full Access and the Shared Container</h2>
           <div>
             <p>
-              TabForge does not request keyboard Full Access. The companion app
-              and the keyboard share an App Group container, and only the
-              companion app writes to it: one file holding the keyboard settings
-              and snippets changed in the app, with the time each changed.
-              Without Full Access, iOS lets a keyboard read its containing
-              app&apos;s shared container but not write to it. The keyboard reads
-              the file when it appears and adopts each setting or snippet the
-              app changed more recently than the keyboard did, then saves the
-              result in its own container. A missing, unreadable, or unusually
-              large file is ignored.
+              From version 2.0.0 the keyboard asks iOS for Full Access as an
+              option. It stays off unless you turn it on in the Settings app,
+              and typing, the suggestion bar, autocorrect, swipe, snippets,
+              shortcuts, themes, key click sounds, shared settings, and
+              dictation through the companion app all work without it. iOS
+              shows every keyboard that asks for Full Access the same warning,
+              that the developer could transmit what you type. TabForge&apos;s
+              keyboard makes no network requests with or without Full Access,
+              contains no analytics, and does not store or send your typing.
             </p>
             <p>
-              Changes made with the keyboard&apos;s own gear menu stay in the
-              keyboard&apos;s container. The keyboard cannot send them back, so
-              the app can show a setting the keyboard has since changed. The
-              shared file never contains host text, typing context, learned tap
-              offsets, or which keyboard tips were shown. It is not sent
-              anywhere.
+              Allowing Full Access turns nothing on. Each feature that uses it
+              has its own switch in the keyboard&apos;s gear menu, off by
+              default, and that choice is never taken from the shared file:
+            </p>
+            <ul>
+              <li>
+                <strong>Haptic feedback:</strong> uses the Taptic Engine. iOS
+                lets a keyboard vibrate only with Full Access; key click sounds
+                work without it.
+              </li>
+              <li>
+                <strong>Paste key:</strong> reads the clipboard&apos;s text at
+                the moment you press the Paste key and inserts it. The clipboard
+                is not read at any other time, and nothing from it is kept.
+              </li>
+              <li>
+                <strong>Save added words to the app:</strong> writes the words
+                you added from the suggestion bar to one file in the shared
+                container, so the app can list them. The app merges the file into
+                its word list the next time it opens and deletes it.
+              </li>
+              <li>
+                <strong>Dictate inside the keyboard (Labs):</strong> uses the
+                microphone and Apple&apos;s on-device speech recognizer, only
+                while the keyboard shows it is listening. See Dictation below.
+              </li>
+            </ul>
+            <p>
+              The companion app and the keyboard share an App Group container on
+              the device. The app writes two files there: the keyboard settings,
+              snippets, and word lists changed in the app, with the time each
+              changed, and, when you dictate through the app, the text you
+              approved. Without Full Access, iOS lets a keyboard read its
+              containing app&apos;s shared container but not write to it. The
+              keyboard reads the settings file when it appears and adopts each
+              setting or snippet the app changed more recently than the keyboard
+              did, then saves the result in its own container. A missing,
+              unreadable, or unusually large file is ignored.
             </p>
             <p>
-              Haptic feedback is the only TabForge feature that needs Full
-              Access, because iOS lets a keyboard vibrate only with it. Key click
-              sounds work without it. The companion app lists such features
-              under Settings, Full Access. Each stays off until you turn it on in
-              the keyboard, even when Full Access is granted, and that choice is
-              never taken from the shared file. Because TabForge does not request
-              Full Access, none of them can turn on in this version. A version
-              that requests Full Access will update this policy first.
-            </p>
-            <p>
-              Version note: sharing settings from the companion app is new in
-              version 1.2.0. In version 1.1.1 and earlier, the companion&apos;s
-              keyboard and layout previews keep their settings in memory, the
-              app does not configure the installed keyboard, and no App Group is
-              used.
+              The keyboard changes the shared container in only two ways, both
+              only with Full Access: it writes the added-words file described
+              above when that switch is on, and it deletes dictated text it has
+              already used. It never writes settings back, so changes made with
+              the keyboard&apos;s own gear menu stay in the keyboard&apos;s
+              container and the app can show a setting the keyboard has since
+              changed. The shared files never contain host text, typing context,
+              learned tap offsets, or which keyboard tips were shown. They are
+              not sent anywhere.
             </p>
             <p>
               Snippet names and text are edited in the keyboard&apos;s own
               settings interface. An unfinished snippet edit stays in memory
               until saved or cancelled; editing a snippet does not type its
               draft into the host app. The keyboard inserts a saved snippet into
-              the host only when the user selects it for insertion.
+              the host only when you select it for insertion.
+            </p>
+            <p>
+              Version note: version 1.2.0 and earlier do not request Full
+              Access, and their keyboard never writes to the shared container.
+              Sharing settings from the companion app is new in version 1.2.0. In
+              version 1.1.1 and earlier, the companion&apos;s keyboard and
+              layout previews keep their settings in memory, the app does not
+              configure the installed keyboard, and no App Group is used.
             </p>
           </div>
         </section>
 
         <section>
-          <h2>Voice Input, Dictation, and Writing Tools</h2>
+          <h2>Opening the Companion App from the Keyboard</h2>
           <div>
             <p>
-              The keyboard extension does not record microphone audio. System
-              dictation remains available where iOS provides it, and you can
-              switch to the Apple keyboard.
+              From version 2.0.0 the keyboard can open the companion app when
+              you press Dictate, or when you choose a link in the gear menu, such
+              as your word list, the Full Access explanation, or sending a
+              diagnostics report. A link carries only the screen to show, a
+              random request number, or the measurements described under
+              Diagnostics and Reports. It never carries typed text, and the app
+              treats every link as untrusted.
             </p>
             <p>
-              The companion app&apos;s <strong>Voice to code</strong> feature
-              starts only after a user action and requests microphone and Speech
-              Recognition permissions. It requires on-device English
-              recognition. If that capability or language support is
+              iOS documents no way for a keyboard to open its app, so this may
+              not work in every app you type into; the keyboard then says so and
+              nothing else happens. Version 1.2.0 and earlier do not open the
+              companion app from the keyboard.
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Dictation, Voice to Code, and Writing Tools</h2>
+          <div>
+            <p>
+              Without Full Access, iOS does not let a keyboard use the
+              microphone. The keyboard&apos;s <strong>Dictate</strong> key
+              therefore opens the companion app, which records only after that
+              request, asks for microphone and Speech Recognition permission the
+              first time, and requires on-device English recognition. The Speech
+              Recognition permission message is written by iOS and says that
+              speech data may be sent to Apple; TabForge requires on-device
+              recognition on every request, so that does not happen through
+              TabForge. If on-device recognition or language support is
               unavailable, TabForge does not fall back to cloud recognition.
+              Audio buffers are passed to Apple&apos;s on-device Speech service;
+              the app does not write recordings to a file. Recording is
+              cancelled when the view is dismissed, the app enters the
+              background, or a relevant audio interruption occurs.
             </p>
             <p>
-              Audio buffers are passed to Apple&apos;s on-device Speech service;
-              TabForge does not write recordings to a file. The transcript
-              remains in the voice view until you dismiss it or insert it into
-              the saved playground draft. Recording is cancelled when the view
-              is dismissed, the app enters the background, or a relevant audio
-              interruption occurs.
+              You review the text, which has your dictation replacements
+              applied, and choose <strong>Send to the keyboard</strong> or{" "}
+              <strong>Copy instead</strong>. Sending writes the text to one file
+              in the shared container, protected by iOS while the device is
+              locked. The keyboard inserts it once, in the field that asked; if
+              the cursor is somewhere else, it asks first. The keyboard accepts
+              the text only within five minutes of the request. After that the
+              text is ignored, and the app deletes the file the next time it
+              opens. With Full Access, the keyboard deletes the file itself as
+              soon as it has used the text. The text can therefore remain in
+              that file, on the device, until one of those happens;{" "}
+              <strong>Remove the text</strong> in the app deletes it at once.
+              Copying places the text on the device clipboard, marked local to
+              the device, with a five-minute expiry.
+            </p>
+            <p>
+              <strong>Dictate inside the keyboard</strong> is an optional Labs
+              feature. It needs Full Access, its own switch, microphone and
+              Speech Recognition permission already granted in the app, and
+              enough free memory; otherwise the Dictate key opens the app as
+              described above. iOS does not let a keyboard record through its
+              audio engine even with Full Access, so the keyboard reaches the
+              microphone through a small page in a hidden web view. The page is
+              built into the keyboard, has a content policy that refuses every
+              network request, and the web view keeps no website data. Audio
+              samples are passed to Apple&apos;s on-device speech recognizer; if
+              the device cannot recognize speech on the device, nothing is
+              recorded. Neither audio nor text is stored, and the session ends
+              after 60 seconds, on dismissal, or on a memory warning. This
+              feature has not been proven on every device.
+            </p>
+            <p>
+              The companion playground&apos;s <strong>Voice to code</strong>{" "}
+              feature works the same way as dictation through the app. Its
+              transcript remains in the voice view until you dismiss it or
+              insert it into the saved playground draft.
             </p>
             <p>
               Apple controls system Dictation and Writing Tools. Their
@@ -335,6 +495,13 @@ export default function TabForgePrivacyPolicy() {
               your system settings, rather than TabForge&apos;s on-device voice
               implementation. Review Apple&apos;s disclosures before invoking
               those features with sensitive material.
+            </p>
+            <p>
+              Version note: the Dictate key, sending dictated text to the
+              keyboard, and dictation inside the keyboard are new in version
+              2.0.0. In version 1.2.0 and earlier, the keyboard extension does
+              not record audio, and voice input is available only in the
+              companion app&apos;s Voice to code.
             </p>
           </div>
         </section>
@@ -347,8 +514,7 @@ export default function TabForgePrivacyPolicy() {
               to load products and process optional, one-time tips. Tips do not
               unlock features or start a subscription. All app and keyboard
               features remain free to use. The keyboard extension has no
-              purchase flow, shares no typing context with the companion app,
-              and never writes to the container it shares with the app.
+              purchase flow and shares no typing context with the companion app.
             </p>
             <p>
               Apple presents the purchase confirmation and handles payment
@@ -366,7 +532,7 @@ export default function TabForgePrivacyPolicy() {
               analytics service, or TabForge account. Apple maintains its own
               transaction records; not keeping app records does not remove
               Apple&apos;s records. Apple&apos;s handling of account, payment,
-              and purchase information is described in{' '}
+              and purchase information is described in{" "}
               <a
                 href="https://www.apple.com/legal/privacy/data/en/app-store/"
                 target="_blank"
@@ -380,7 +546,7 @@ export default function TabForgePrivacyPolicy() {
         </section>
 
         <section>
-          <h2>Other Apps, Sharing, and External Links</h2>
+          <h2>Other Apps, Sharing, Files, and External Links</h2>
           <div>
             <p>
               When you use the keyboard extension, TabForge inserts text into
@@ -397,6 +563,12 @@ export default function TabForgePrivacyPolicy() {
               its own policies. Review the draft and recipient before sharing.
             </p>
             <p>
+              Importing a words file reads a file you picked, on the device, and
+              adds only what you confirm after a review. The file is not kept,
+              and nothing in it is run or fetched. Exporting writes your word
+              list and replacements to a place you choose.
+            </p>
+            <p>
               Opening a repository or other external link is a user-initiated
               action handled by the system or browser. The destination receives
               an ordinary web request under its own privacy policy. TabForge
@@ -404,12 +576,12 @@ export default function TabForgePrivacyPolicy() {
               notices are bundled and read locally.
             </p>
             <p>
-              The keyboard extension does not launch the companion app.
-              Configure the keyboard from its gear menu in another app, or in the
-              companion app&apos;s Playground, Layouts, and Themes; changes made
-              in the companion app reach the keyboard the next time it opens. The
-              companion app also contains setup and compatibility information,
-              source/privacy links, credits, and licenses.
+              Configure the keyboard from its gear menu in another app, in the
+              companion Playground, or from the companion app&apos;s Settings;
+              changes made in the companion app reach the keyboard the next time
+              it opens. The companion app also contains setup and compatibility
+              information, an explanation of Full Access and of what the keyboard
+              can see, source and privacy links, credits, and licenses.
             </p>
           </div>
         </section>
@@ -419,10 +591,11 @@ export default function TabForgePrivacyPolicy() {
           <div>
             <p>
               TabForge includes no third-party code packages, SDKs, or network
-              services. The word lists and theme colors below are bundled as
-              static data and used offline on the device; Apple&apos;s frameworks
-              come with iOS. Nothing you type is shared with any of these
-              projects.
+              services. The word lists, emoji names, and theme colors below are
+              bundled as static data and used offline on the device, and two
+              small source files are adapted from the open-source Hex project
+              and credited in place. Apple&apos;s frameworks come with iOS.
+              Nothing you type is shared with any of these projects.
             </p>
             <ul>
               {TABFORGE_CREDITS.map((credit) => (
@@ -453,10 +626,25 @@ export default function TabForgePrivacyPolicy() {
           <div>
             <p>
               TabForge contains no typed-text logging or automatic diagnostic
-              uploader. Apple may provide crash reports, TestFlight feedback,
-              and device diagnostics according to your system and testing
-              choices. The project does not intentionally add document text to
-              those reports.
+              uploader.
+            </p>
+            <p>
+              From version 2.0.0 the keyboard keeps a short list of fixed steps
+              it took, such as &ldquo;loaded&rdquo; or &ldquo;memory
+              warning,&rdquo; with its memory use at each, in memory only. Its
+              gear menu can show a report made from that list: the app version,
+              the iOS version, whether Full Access is on, whether the shared
+              settings could be read, memory figures, and the key click setting.
+              A report holds numbers and fixed words only, never typed text or
+              the name of the app you are typing into. It leaves the keyboard
+              only when you choose to send it to the companion app, which
+              displays it and does not save it, or to type it into the current
+              field.
+            </p>
+            <p>
+              Apple may provide crash reports, TestFlight feedback, and device
+              diagnostics according to your system and testing choices. The
+              project does not intentionally add document text to those reports.
             </p>
             <p>
               If you choose to submit a bug report, any screenshots, logs, or

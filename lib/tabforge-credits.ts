@@ -10,7 +10,7 @@ export const TABFORGE_CREDITS = [
   {
     name: "SymSpell",
     href: "https://github.com/wolfgarbe/SymSpell",
-    use: "Wolf Garbe’s English word frequencies, via symspellpy, used to rank corrections and swipe matches.",
+    use: "Wolf Garbe’s English word and word-pair frequencies, via symspellpy, used to rank corrections, suggestions, and swipe matches. Word pairs are used from version 2.0.0.",
     license: "MIT",
   },
   {
@@ -18,6 +18,18 @@ export const TABFORGE_CREDITS = [
     href: "https://books.google.com/ngrams",
     use: "The word counts behind those frequencies. Google does not sponsor or endorse TabForge.",
     license: "CC BY 3.0",
+  },
+  {
+    name: "gemoji",
+    href: "https://github.com/github/gemoji",
+    use: "Emoji names from GitHub’s gemoji for the optional emoji shortcodes in Labs, from version 2.0.0. GitHub does not sponsor or endorse TabForge.",
+    license: "MIT",
+  },
+  {
+    name: "Hex",
+    href: "https://github.com/anomalyco/hex",
+    use: "The open .hexwords words file format, and adapted code for opening the companion app from the keyboard and for the keyboard’s optional microphone capture, from version 2.0.0. © 2026 Christopher Langton.",
+    license: "MIT",
   },
   {
     name: "Nord",
@@ -34,7 +46,7 @@ export const TABFORGE_CREDITS = [
   {
     name: "Apple frameworks",
     href: "https://developer.apple.com/documentation/",
-    use: "SwiftUI, UIKit, and Speech, provided by iOS rather than bundled.",
+    use: "SwiftUI, UIKit, Speech, and WebKit, provided by iOS rather than bundled. WebKit is used only to reach the microphone for the optional dictation inside the keyboard and loads nothing from the internet.",
     license: "Apple platform terms",
   },
 ] as const;
