@@ -79,8 +79,8 @@ export default function TabForgePrivacyPolicy() {
             <li>
               <strong>Full Access is optional.</strong> From version 2.0.0 the
               keyboard asks iOS for Full Access as an option. Typing, the
-              suggestion bar, autocorrect, swipe, snippets, shortcuts, themes,
-              and dictation through the companion app all work without it.
+              suggestion bar, autocorrect, swipe, snippets, shortcuts, and
+              themes all work without it.
               Allowing it turns nothing on: each feature that uses it has its own
               switch, off until you turn it on. The keyboard makes no network
               requests either way.
@@ -335,8 +335,8 @@ export default function TabForgePrivacyPolicy() {
               From version 2.0.0 the keyboard asks iOS for Full Access as an
               option. It stays off unless you turn it on in the Settings app,
               and typing, the suggestion bar, autocorrect, swipe, snippets,
-              shortcuts, themes, key click sounds, shared settings, and
-              dictation through the companion app all work without it. iOS
+              shortcuts, themes, key click sounds, and shared settings all
+              work without it. iOS
               shows every keyboard that asks for Full Access the same warning,
               that the developer could transmit what you type. TabForge&apos;s
               keyboard makes no network requests with or without Full Access,
@@ -424,9 +424,11 @@ export default function TabForgePrivacyPolicy() {
               treats every link as untrusted.
             </p>
             <p>
-              iOS documents no way for a keyboard to open its app, so this may
-              not work in every app you type into; the keyboard then says so and
-              nothing else happens. Version 1.2.0 and earlier do not open the
+              iOS documents no way for a keyboard to open its app, and recent
+              versions of iOS may allow it only when Full Access is on, so this
+              may not work everywhere. When it does not, the keyboard says so and
+              nothing else happens; you can still dictate in the app and copy the
+              text. Version 1.2.0 and earlier do not open the
               companion app from the keyboard.
             </p>
           </div>
