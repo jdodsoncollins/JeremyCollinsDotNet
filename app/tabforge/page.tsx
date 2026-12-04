@@ -138,7 +138,7 @@ export default function TabForgePage() {
             </div>
             <div>
               <dt>Privacy</dt>
-              <dd>No Full Access requested</dd>
+              <dd>Works without Full Access</dd>
             </div>
           </dl>
 
@@ -309,8 +309,8 @@ export default function TabForgePage() {
             <div>
               <h2 id="source-title">Your keystrokes stay yours</h2>
               <p>
-                The keyboard does not log or transmit what you type. No Full
-                Access is requested. No ads, analytics, or accounts.
+                The keyboard does not log or transmit what you type, and it
+                works without Full Access. No ads, analytics, or accounts.
               </p>
               <p>
                 Settings, snippets, and anything an optional feature learns stay
