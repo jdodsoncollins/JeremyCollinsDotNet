@@ -22,7 +22,7 @@ export default function TabForgePrivacyPolicy() {
     <AppDocument
       app="tabforge"
       title="TabForge Privacy Policy"
-      effectiveDate="December 3, 2026"
+      effectiveDate="December 7, 2026"
       jsonLd={tabforgePrivacyJsonLd}
     >
       <div>
@@ -81,9 +81,10 @@ export default function TabForgePrivacyPolicy() {
               keyboard asks iOS for Full Access as an option. Typing, the
               suggestion bar, autocorrect, swipe, snippets, shortcuts, and
               themes all work without it.
-              Allowing it turns nothing on: each feature that uses it has its own
-              switch, off until you turn it on. The keyboard makes no network
-              requests either way.
+              Each feature that uses it has its own switch. Dictation inside the
+              keyboard is on once you allow Full Access, until you turn it off;
+              the others stay off until you turn them on. The keyboard makes no
+              network requests either way.
             </li>
             <li>
               <strong>What is saved stays on your device.</strong> Keyboard
@@ -147,7 +148,11 @@ export default function TabForgePrivacyPolicy() {
               from what you type. The bar also offers the result of arithmetic
               typed before the cursor, the next stop of a snippet, a way to take
               back a correction, and, when emoji shortcodes are turned on in
-              Labs, emoji matching a typed name. None of this is saved. The
+              Labs, emoji matching a typed name. With autocorrect on, it also
+              shows the change Space is about to make to the word being typed,
+              beside the word as typed; that is worked out the same way as the
+              correction itself, and the keyboard learns nothing from a word
+              that is still being typed. None of this is saved. The
               optional Labs feature that enlarges the touch area of likely next
               letters uses the same bundled lists.
             </p>
@@ -343,9 +348,11 @@ export default function TabForgePrivacyPolicy() {
               contains no analytics, and does not store or send your typing.
             </p>
             <p>
-              Allowing Full Access turns nothing on. Each feature that uses it
-              has its own switch in the keyboard&apos;s gear menu, off by
-              default, and that choice is never taken from the shared file:
+              Each feature that uses Full Access has its own switch in the
+              keyboard&apos;s gear menu, and that choice is never taken from the
+              shared file. Dictation inside the keyboard is on as soon as you
+              allow Full Access, until you turn it off there; every other
+              feature stays off until you turn it on:
             </p>
             <ul>
               <li>
@@ -365,7 +372,8 @@ export default function TabForgePrivacyPolicy() {
                 its word list the next time it opens and deletes it.
               </li>
               <li>
-                <strong>Dictate inside the keyboard (Labs):</strong> uses the
+                <strong>Dictate inside the keyboard (on with Full Access):</strong>{" "}
+                uses the
                 microphone and Apple&apos;s on-device speech recognizer, only
                 while the keyboard shows it is listening. See Dictation below.
               </li>
@@ -470,10 +478,10 @@ export default function TabForgePrivacyPolicy() {
               the device, with a five-minute expiry.
             </p>
             <p>
-              <strong>Dictate inside the keyboard</strong> is an optional Labs
-              feature. It needs Full Access, its own switch, microphone and
-              Speech Recognition permission already granted in the app, and
-              enough free memory; otherwise the Dictate key opens the app as
+              <strong>Dictate inside the keyboard</strong> works when you allow
+              Full Access, unless you turn its switch off in the gear menu. It
+              also needs microphone and Speech Recognition permission already
+              granted in the app, and enough free memory; otherwise the Dictate key opens the app as
               described above. iOS does not let a keyboard record through its
               audio engine even with Full Access, so the keyboard reaches the
               microphone through a small page in a hidden web view. The page is
