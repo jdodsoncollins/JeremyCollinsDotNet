@@ -22,7 +22,7 @@ export default function TabForgePrivacyPolicy() {
     <AppDocument
       app="tabforge"
       title="TabForge Privacy Policy"
-      effectiveDate="December 7, 2026"
+      effectiveDate="December 8, 2026"
       jsonLd={tabforgePrivacyJsonLd}
     >
       <div>
@@ -59,8 +59,9 @@ export default function TabForgePrivacyPolicy() {
         <p>
           Version 2.0.0 adds an optional Full Access request with a separate
           switch for each feature that uses it, a suggestion bar, a personal
-          word list, a Dictate key that hands off to the companion app, a Paste
-          key, optional dictation inside the keyboard, and an on-device
+          word list, a Paste key, a Dictate key that is shown only while Full
+          Access is on and records inside the keyboard or through the
+          companion app, and an on-device
           diagnostics report. Each is described below, with a note where
           earlier versions differ. Nothing in 2.0.0 sends typing, speech, or
           any other data off the device.
@@ -83,8 +84,9 @@ export default function TabForgePrivacyPolicy() {
               themes all work without it.
               Each feature that uses it has its own switch. Dictation inside the
               keyboard is on once you allow Full Access, until you turn it off;
-              the others stay off until you turn them on. The keyboard makes no
-              network requests either way.
+              the others stay off until you turn them on. The keyboard shows
+              its Dictate key only while Full Access is on. The keyboard makes
+              no network requests either way.
             </li>
             <li>
               <strong>What is saved stays on your device.</strong> Keyboard
@@ -424,7 +426,8 @@ export default function TabForgePrivacyPolicy() {
           <div>
             <p>
               From version 2.0.0 the keyboard can open the companion app when
-              you press Dictate, or when you choose a link in the gear menu, such
+              you press Dictate and it does not record inside the keyboard, or
+              when you choose a link in the gear menu, such
               as your word list, the Full Access explanation, or sending a
               diagnostics report. A link carries only the screen to show, a
               random request number, or the measurements described under
@@ -434,9 +437,11 @@ export default function TabForgePrivacyPolicy() {
             <p>
               iOS documents no way for a keyboard to open its app, and recent
               versions of iOS may allow it only when Full Access is on, so this
-              may not work everywhere. When it does not, the keyboard says so and
-              nothing else happens; you can still dictate in the app and copy the
-              text. Version 1.2.0 and earlier do not open the
+              may not work everywhere. That is one reason the Dictate key is
+              shown only with Full Access. When a link does not open the app,
+              nothing else happens, and the keyboard says so where iOS reports
+              the failure; you can still open the app yourself, dictate there
+              and copy the text. Version 1.2.0 and earlier do not open the
               companion app from the keyboard.
             </p>
           </div>
@@ -447,10 +452,36 @@ export default function TabForgePrivacyPolicy() {
           <div>
             <p>
               Without Full Access, iOS does not let a keyboard use the
-              microphone. The keyboard&apos;s <strong>Dictate</strong> key
-              therefore opens the companion app, which records only after that
-              request, asks for microphone and Speech Recognition permission the
-              first time, and requires on-device English recognition. The Speech
+              microphone, and it may not let a keyboard open its app. The
+              keyboard therefore shows its <strong>Dictate</strong> key only
+              while Full Access is on. While it is off, the last row of the
+              keyboard&apos;s gear menu says so and how to turn it on, and
+              iOS&apos;s own dictation key remains wherever the app you are
+              typing in shows it.
+            </p>
+            <p>
+              <strong>Dictate inside the keyboard</strong> works when you allow
+              Full Access, unless you turn its switch off in the gear menu. It
+              also needs microphone and Speech Recognition permission already
+              granted in the app, and enough free memory; otherwise the Dictate
+              key says why and opens the app as described below.
+              iOS does not let a keyboard record through its
+              audio engine even with Full Access, so the keyboard reaches the
+              microphone through a small page in a hidden web view. The page is
+              built into the keyboard, has a content policy that refuses every
+              network request, and the web view keeps no website data. Audio
+              samples are passed to Apple&apos;s on-device speech recognizer; if
+              the device cannot recognize speech on the device, nothing is
+              recorded. Neither audio nor text is stored, and the session ends
+              after 60 seconds, on dismissal, or on a memory warning, which
+              inserts what was recognized so far and says why it stopped. This
+              feature has not been proven on every device.
+            </p>
+            <p>
+              When the Dictate key opens the companion app, the app records
+              only after that request, asks for microphone and Speech
+              Recognition permission the first time, and requires on-device
+              English recognition. The Speech
               Recognition permission message is written by iOS and says that
               speech data may be sent to Apple; TabForge requires on-device
               recognition on every request, so that does not happen through
@@ -476,22 +507,6 @@ export default function TabForgePrivacyPolicy() {
               <strong>Remove the text</strong> in the app deletes it at once.
               Copying places the text on the device clipboard, marked local to
               the device, with a five-minute expiry.
-            </p>
-            <p>
-              <strong>Dictate inside the keyboard</strong> works when you allow
-              Full Access, unless you turn its switch off in the gear menu. It
-              also needs microphone and Speech Recognition permission already
-              granted in the app, and enough free memory; otherwise the Dictate key opens the app as
-              described above. iOS does not let a keyboard record through its
-              audio engine even with Full Access, so the keyboard reaches the
-              microphone through a small page in a hidden web view. The page is
-              built into the keyboard, has a content policy that refuses every
-              network request, and the web view keeps no website data. Audio
-              samples are passed to Apple&apos;s on-device speech recognizer; if
-              the device cannot recognize speech on the device, nothing is
-              recorded. Neither audio nor text is stored, and the session ends
-              after 60 seconds, on dismissal, or on a memory warning. This
-              feature has not been proven on every device.
             </p>
             <p>
               The companion playground&apos;s <strong>Voice to code</strong>{" "}
