@@ -141,6 +141,19 @@ export const paperAndGrainJsonLd = {
   author: { "@id": personId },
 };
 
+export const flightSimJsonLd = {
+  "@type": "Article",
+  "@id": `${SITE}/flight-sim#article`,
+  headline: "Building a 1942 flight sim from old maps",
+  description:
+    "How a Spitfire flight sim for iPhone is being built from 1940s Ordnance Survey maps, with the maps shown next to the same places in the game.",
+  url: `${SITE}/flight-sim`,
+  image: `${SITE}/flight-sim/spitfire.webp`,
+  inLanguage: "en-US",
+  author: { "@id": personId, "@type": "Person", name: "Jeremy Collins" },
+  isPartOf: { "@id": websiteId },
+};
+
 export const faqJsonLd = {
   "@type": "FAQPage",
   "@id": faqId,

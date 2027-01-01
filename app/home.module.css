@@ -1592,3 +1592,70 @@
     opacity: 0 !important;
   }
 }
+
+/* Work without an App Store page yet: a map and the same place in the game. */
+.inProgress {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.1fr;
+  gap: 4px;
+  align-items: stretch;
+  margin-top: 56px;
+  color: #f0f3f1;
+  background: #2c3a33;
+}
+.inProgress img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+}
+.inProgress > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  padding: 28px 36px;
+}
+.page .inProgress h3 {
+  --home-tracking: 0;
+  color: inherit;
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 500;
+}
+.inProgress p {
+  color: #c3cec8;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-top: 10px !important;
+}
+.inProgress a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 11px;
+  margin-top: 10px;
+  font-size: 14px;
+}
+:global(:root[data-era="1980s"]) .inProgress img {
+  image-rendering: pixelated;
+  filter: grayscale(1) sepia(1) saturate(2) hue-rotate(43deg);
+}
+@media (max-width: 760px) {
+  .inProgress {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 28px;
+  }
+  .inProgress img {
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+  .inProgress > div {
+    grid-column: 1 / -1;
+    padding: 24px;
+  }
+}

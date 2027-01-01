@@ -18,6 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
     {
+      url: `${baseUrl}/flight-sim`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}${CODABLE_GUIDES_BASE}`,
       lastModified: new Date(CODABLE_GUIDES_INDEX_UPDATED),
       changeFrequency: "monthly",

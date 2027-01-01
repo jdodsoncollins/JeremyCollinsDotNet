@@ -29,6 +29,7 @@ Jeremy Collins is a senior software engineer at Webflow. His recent work is grow
 - [Taktung](https://jeremycollins.net/taktung): Vercel deployment status, logs, comparisons, and Field Log
 - [TabForge](https://jeremycollins.net/tabforge): programming keyboard for iPhone and iPad
 - [Paper & Grain](https://jeremycollins.net/paper-and-grain): a calm origami game with six Starting points
+- [Building a 1942 flight sim](https://jeremycollins.net/flight-sim): how an unreleased Spitfire sim for iPhone is being built from 1940s maps, with map and game comparisons
 - [Paper & Grain support](https://jeremycollins.net/paper-and-grain/support): gestures, saved work, and troubleshooting
 - [Codable privacy policy](https://jeremycollins.net/codable/privacy)
 - [Taktung privacy policy](https://jeremycollins.net/taktung/privacy)

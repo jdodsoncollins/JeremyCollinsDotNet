@@ -60,6 +60,12 @@ Support: https://jeremycollins.net/paper-and-grain/support
 
 Privacy policy: https://jeremycollins.net/paper-and-grain/privacy
 
+## 1942 flight sim (in progress)
+
+An unreleased Spitfire flight sim for iPhone, set over southern England in August 1942 and built from Ordnance Survey maps of the 1940s. The build story shows the old maps next to the same places in the game.
+
+Details: https://jeremycollins.net/flight-sim
+
 ## Site
 
 - Home: https://jeremycollins.net/
