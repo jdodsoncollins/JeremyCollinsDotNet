@@ -41,9 +41,7 @@ const overviews = {
   taktung: {
     name: "Taktung",
     wide: "/apps/taktung-overview.mp4",
-    square: "/apps/taktung-overview-square.mp4",
     poster: "/apps/taktung-overview-poster.webp",
-    squarePoster: "/apps/taktung-overview-square-poster.webp",
     paper: "#f5f6f8",
     line: "#d7dfe1",
     caption:
@@ -63,9 +61,12 @@ export function AppOverview({
   const media = overviews[app];
   const player = useRef<HTMLVideoElement>(null);
   const descriptionId = useId();
-  const src = square ? media.square : media.wide;
+  const source =
+    square && "square" in media
+      ? { video: media.square, poster: media.squarePoster }
+      : { video: media.wide, poster: media.poster };
   const { props: poster } = getImageProps({
-    src: square ? media.squarePoster : media.poster,
+    src: source.poster,
     alt: "",
     width: square ? 540 : 960,
     height: 540,
@@ -207,8 +208,8 @@ export function AppOverview({
         aria-label={`${media.name} app overview`}
         aria-describedby={descriptionId}
       >
-        <source src={src} type="video/mp4" />
-        <a href={src}>Watch the {media.name} overview</a>
+        <source src={source.video} type="video/mp4" />
+        <a href={source.video}>Watch the {media.name} overview</a>
       </video>
       <figcaption id={descriptionId} className={styles.caption}>
         {media.caption}

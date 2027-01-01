@@ -41,14 +41,13 @@ export const metadata: Metadata = {
     template: "%s | Jeremy Collins",
   },
   description:
-    "Jeremy Collins is a product engineer and builder at Webflow in the Greater Sacramento area, making Codable, Taktung, TabForge, and Paper & Grain for iPhone and iPad.",
+    "Jeremy Collins is a product engineer and builder at Webflow in the Greater Sacramento area, making Codable, TabForge, and Paper & Grain for iPhone and iPad.",
   keywords: [
     "Jeremy Collins",
     "software engineer",
     "Webflow",
     "growth engineering",
     "Codable",
-    "Taktung",
     "TabForge",
     "Paper & Grain",
     "iOS developer tools",
@@ -75,7 +74,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Jeremy Collins",
     description:
-      "Software engineer at Webflow. Maker of Codable, Taktung, TabForge, and Paper & Grain for iPhone and iPad.",
+      "Software engineer at Webflow. Maker of Codable, TabForge, and Paper & Grain for iPhone and iPad.",
     url: "https://jeremycollins.net",
     siteName: "JeremyCollins.net",
     type: "profile",
@@ -97,7 +96,7 @@ export const metadata: Metadata = {
     creator: "jollins",
     site: "jollins",
     description:
-      "Software engineer at Webflow. Maker of Codable, Taktung, TabForge, and Paper & Grain for iPhone and iPad.",
+      "Software engineer at Webflow. Maker of Codable, TabForge, and Paper & Grain for iPhone and iPad.",
     images: ["/logo.png"],
   },
   category: "technology",

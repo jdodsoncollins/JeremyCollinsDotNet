@@ -388,7 +388,6 @@ export default function FlightSimPage() {
         </div>
         <nav aria-label="My apps">
           <Link href="/codable">Codable</Link>
-          <Link href="/taktung">Taktung</Link>
           <Link href="/tabforge">TabForge</Link>
           <Link href="/paper-and-grain">Paper &amp; Grain</Link>
         </nav>

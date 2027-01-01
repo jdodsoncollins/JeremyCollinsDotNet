@@ -18,7 +18,6 @@ test("llms-full.txt exists for answer engines", () => {
   assert.match(text, /^# Jeremy Collins/m);
   assert.match(text, /Webflow/);
   assert.match(text, /Codable/);
-  assert.match(text, /Taktung/);
   assert.match(text, /jeremy@jeremycollins\.net/);
 });
 
@@ -44,7 +43,6 @@ test("home JSON-LD describes the person, site, and launched apps", () => {
   assert.match(schema, /FAQPage/);
   assert.match(schema, /Who is Jeremy Collins/);
   assert.match(schema, /Codable/);
-  assert.match(schema, /Taktung/);
   assert.match(schema, /TabForge/);
   assert.match(schema, /Paper & Grain/);
   assert.doesNotMatch(schema, /Codeatrophy/);
@@ -68,7 +66,6 @@ test("answer engines can read a FAQ in llms.txt", () => {
   assert.match(text, /^## FAQ/m);
   assert.match(text, /Who is Jeremy Collins/);
   assert.match(text, /What is Codable/);
-  assert.match(text, /What is Taktung/);
 });
 
 test("robots.txt allows answer-engine crawlers and hides oauth helpers", () => {
@@ -83,23 +80,43 @@ test("robots.txt allows answer-engine crawlers and hides oauth helpers", () => {
   assert.match(robots, /\/mobileflow-token/);
 });
 
-test("Taktung privacy policy is published under the app with legacy redirects", () => {
-  const page = fs.readFileSync("app/taktung/privacy/page.tsx", "utf8");
+test("Taktung pages stay up for the App Store listing with legacy redirects", () => {
+  const page = fs.readFileSync("app/taktung/page.tsx", "utf8");
+  const support = fs.readFileSync("app/taktung/support/page.tsx", "utf8");
+  const privacy = fs.readFileSync("app/taktung/privacy/page.tsx", "utf8");
   const sitemap = fs.readFileSync("app/sitemap.ts", "utf8");
-  const schema = fs.readFileSync("lib/json-ld.ts", "utf8");
-  const llms = fs.readFileSync("public/llms.txt", "utf8");
   const redirects = fs.readFileSync("next.config.ts", "utf8");
 
-  assert.match(page, /Taktung Privacy Policy/);
-  assert.match(page, /taktungPrivacyJsonLd/);
-  assert.match(page, /canonical: "\/taktung\/privacy"/);
-  assert.match(sitemap, /taktung\/privacy/);
   assert.doesNotMatch(sitemap, /-privacy-policy/);
-  assert.match(schema, /taktungPrivacyJsonLd/);
-  assert.match(llms, /https:\/\/jeremycollins\.net\/taktung\/privacy/);
+  assert.match(page, /canonical: "\/taktung"/);
+  assert.match(page, /id="support"/);
+  assert.match(support, /redirect\("\/taktung#support"\)/);
+  assert.match(privacy, /Taktung Privacy Policy/);
+  assert.match(privacy, /taktungPrivacyJsonLd/);
+  assert.match(privacy, /canonical: "\/taktung\/privacy"/);
   assert.match(redirects, /\/takt-privacy-policy/);
   assert.match(redirects, /\/taktung-privacy-policy/);
   assert.match(redirects, /destination: "\/taktung\/privacy"/);
+});
+
+test("nothing else on the site links to or lists Taktung", () => {
+  for (const file of [
+    "app/layout.tsx",
+    "app/page.tsx",
+    "app/codable/page.tsx",
+    "app/tabforge/page.tsx",
+    "app/paper-and-grain/page.tsx",
+    "app/flight-sim/page.tsx",
+    "app/sitemap.ts",
+    "components/projects-section.tsx",
+    "components/footer.tsx",
+    "components/header.tsx",
+    "components/home-navigation.tsx",
+    "public/llms.txt",
+    "public/llms-full.txt",
+  ]) {
+    assert.doesNotMatch(fs.readFileSync(file, "utf8"), /taktung/i, file);
+  }
 });
 
 test("old Gatsby service worker is replaced with an unregistering stub", () => {

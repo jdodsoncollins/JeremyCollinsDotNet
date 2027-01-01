@@ -383,7 +383,8 @@ try {
     await page.request.get(new URL("/sitemap.xml", baseURL).href)
   ).text();
   assert.doesNotMatch(sitemap, /-privacy-policy/);
-  for (const app of ["codable", "taktung", "tabforge", "paper-and-grain"]) {
+  assert.doesNotMatch(sitemap, /taktung/);
+  for (const app of ["codable", "tabforge", "paper-and-grain"]) {
     assert.ok(sitemap.includes(`https://jeremycollins.net/${app}/privacy`));
   }
   for (const { width, era } of [
