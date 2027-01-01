@@ -319,6 +319,7 @@ export default function PaperAndGrainPage() {
           <Link href="/codable">Codable</Link>
           <Link href="/taktung">Taktung</Link>
           <Link href="/tabforge">TabForge</Link>
+          <Link href="/flight-sim">1942 flight sim</Link>
         </nav>
         <div>
           <Link href="/paper-and-grain/support">Support</Link>

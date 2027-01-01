@@ -304,6 +304,7 @@ export default function TaktungPage() {
           <Link href="/codable">Codable</Link>
           <Link href="/tabforge">TabForge</Link>
           <Link href="/paper-and-grain">Paper &amp; Grain</Link>
+          <Link href="/flight-sim">1942 flight sim</Link>
         </nav>
       </footer>
     </div>

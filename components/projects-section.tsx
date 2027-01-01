@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { APP_PRODUCTS } from "@/lib/app-products";
+import { PAIRS } from "@/lib/flight-sim-story";
 import { AppArrow } from "@/components/app-icons";
 import { HomeLandscape } from "@/components/home-landscape";
 import { AppOverview } from "@/components/app-overview";
@@ -139,6 +140,31 @@ export function ProjectsSection() {
             </div>
           </article>
         ))}
+      </div>
+      <div className={styles.inProgress}>
+        <Image
+          src={PAIRS.dover.source.src}
+          width={PAIRS.dover.source.width}
+          height={PAIRS.dover.source.height}
+          sizes="(max-width: 760px) 50vw, 360px"
+          alt="Dover harbour on a 1940s Ordnance Survey map"
+        />
+        <Image
+          src={PAIRS.dover.game.src}
+          width={PAIRS.dover.game.width}
+          height={PAIRS.dover.game.height}
+          sizes="(max-width: 760px) 50vw, 360px"
+          alt="The same harbour in the flight sim"
+        />
+        <div>
+          <h3>In progress: a 1942 flight sim</h3>
+          <p>
+            A Spitfire over southern England, built from the maps of the time.
+          </p>
+          <Link href="/flight-sim">
+            See how it’s being built <AppArrow direction="right" />
+          </Link>
+        </div>
       </div>
     </section>
   );

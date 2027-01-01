@@ -109,3 +109,31 @@ test("old Gatsby service worker is replaced with an unregistering stub", () => {
   assert.doesNotMatch(sw, /gatsby-plugin-offline/);
   assert.doesNotMatch(sw, /workbox/);
 });
+
+test("flight sim build story is listed, credited, and complete", async () => {
+  const { PAIRS, SPITFIRE, TAKEOFF, CANTERBURY_EARLY } = await import(
+    "../lib/flight-sim-story.ts"
+  );
+  const page = fs.readFileSync("app/flight-sim/page.tsx", "utf8");
+
+  const story = page + fs.readFileSync("lib/flight-sim-story.ts", "utf8");
+
+  assert.match(page, /canonical: "\/flight-sim"/);
+  // Build dates stay vague: a month range is fine, a day is not.
+  assert.doesNotMatch(story, /(December|January|Dec|Jan)\.? \d|Christmas/);
+  assert.match(page, /Crown copyright expired/);
+  assert.match(page, /flightSimJsonLd/);
+  assert.match(fs.readFileSync("app/sitemap.ts", "utf8"), /\/flight-sim/);
+  for (const file of ["public/llms.txt", "public/llms-full.txt"]) {
+    assert.match(fs.readFileSync(file, "utf8"), /jeremycollins\.net\/flight-sim/);
+  }
+  for (const pair of Object.values(PAIRS)) {
+    for (const image of [pair.source, pair.game]) {
+      assert.ok(image.alt.length > 40, `${image.src} needs alt text`);
+      assert.ok(fs.existsSync(`public${image.src}`), image.src);
+    }
+  }
+  for (const image of [SPITFIRE, TAKEOFF, CANTERBURY_EARLY]) {
+    assert.ok(fs.existsSync(`public${image.src}`), image.src);
+  }
+});
