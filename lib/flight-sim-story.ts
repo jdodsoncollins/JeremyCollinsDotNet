@@ -172,7 +172,7 @@ export const PAIRS = {
     id: "poplar",
     title: "Poplar, east London",
     caption:
-      "The same few streets twice: the 1940 map on the left, and on the right the rows of houses the game’s tools worked out from it. This is a working picture, not a view from the game.",
+      "The same few streets twice: the 1940 map first, then the rows of houses the game’s tools worked out from it. This is a working picture, not a view from the game.",
     source: image(
       "poplar-map",
       "Ordnance Survey map, published 1940",
