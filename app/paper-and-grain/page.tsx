@@ -317,7 +317,6 @@ export default function PaperAndGrainPage() {
         <Link href="/">Made by Jeremy Collins</Link>
         <nav aria-label="Other apps">
           <Link href="/codable">Codable</Link>
-          <Link href="/taktung">Taktung</Link>
           <Link href="/tabforge">TabForge</Link>
           <Link href="/flight-sim">1942 flight sim</Link>
         </nav>

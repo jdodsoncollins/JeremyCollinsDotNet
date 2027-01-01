@@ -15,7 +15,9 @@ const browser =
           (existsSync("/usr/bin/chromium") ? "/usr/bin/chromium" : undefined),
         args: ["--no-sandbox", "--disable-dev-shm-usage"],
       });
-const apps = ["tabforge", "paper-and-grain", "codable", "taktung"];
+const apps = ["tabforge", "paper-and-grain", "codable"];
+// Taktung keeps its page for the App Store listing but is not on the homepage.
+const detailApps = [...apps, "taktung"];
 let checks = 0;
 
 async function pageIn({
@@ -50,7 +52,7 @@ async function openHome(page) {
   await page.locator("[data-home-motion]").waitFor();
   assert.equal(
     await page.locator("[data-home-project] [data-app-overview] video").count(),
-    4,
+    apps.length,
   );
 }
 
@@ -332,7 +334,7 @@ try {
   checks += 1;
 
   const detail = await pageIn();
-  for (const app of apps) {
+  for (const app of detailApps) {
     assert.equal(
       (await detail.page.goto(new URL(`/${app}`, baseURL).href)).status(),
       200,

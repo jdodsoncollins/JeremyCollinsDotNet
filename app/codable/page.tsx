@@ -281,7 +281,6 @@ export default function CodablePage() {
         </div>
         <nav aria-label="More apps">
           <Link href="/tabforge">TabForge</Link>
-          <Link href="/taktung">Taktung</Link>
           <Link href="/paper-and-grain">Paper &amp; Grain</Link>
           <Link href="/flight-sim">1942 flight sim</Link>
         </nav>

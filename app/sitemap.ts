@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
     },
-    ...["codable", "taktung", "tabforge", "paper-and-grain"].map((app) => ({
+    ...["codable", "tabforge", "paper-and-grain"].map((app) => ({
       url: `${baseUrl}/${app}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
@@ -37,12 +37,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       url: `${baseUrl}/codable/privacy`,
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.4,
-    },
-    {
-      url: `${baseUrl}/taktung/privacy`,
       lastModified: new Date(),
       changeFrequency: "yearly",
       priority: 0.4,

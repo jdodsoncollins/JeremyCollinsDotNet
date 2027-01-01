@@ -35,15 +35,6 @@ const projects = [
       "Explore the live page’s DOM and styles, run JavaScript, and follow network requests. Web developer tools for your iPhone and iPad.",
     features: ["Elements, console & network", "Responsive viewport testing"],
   },
-  {
-    app: APP_PRODUCTS.taktung,
-    kind: "taktung",
-    category: "Vercel deployments",
-    title: "Inspect your Vercel deployments",
-    description:
-      "See what’s live, read build logs, and compare real page captures. Save deployment evidence in a local Field Log.",
-    features: ["Production checks & comparisons", "Home Screen status widgets"],
-  },
 ] as const;
 
 export function ProjectsSection() {
@@ -99,15 +90,10 @@ export function ProjectsSection() {
                     Free, with no ads and no account. An optional Tip Jar
                     supports the app and doesn’t unlock anything.
                   </>
-                ) : kind === "codable" || kind === "tabforge" ? (
+                ) : (
                   <>
                     Free to use. Optional tips support the app. No ads,
                     tracking, or subscriptions.
-                  </>
-                ) : (
-                  <>
-                    Free to use. No ads, tracking, subscriptions, or in-app
-                    purchases.
                   </>
                 )}
               </p>

@@ -448,7 +448,7 @@
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 28px;
   margin-bottom: 44px;
 }
@@ -640,32 +640,6 @@
   box-shadow: none !important;
   backdrop-filter: none !important;
 }
-.taktung {
-  --card-paper: #171f1a;
-  --card-ink: #f3f1e8;
-  --card-muted: #b5bdae;
-  --card-line: #2e3b30;
-  background: #171f1a;
-}
-.taktung .appBrand h3 {
-  font-style: normal;
-}
-.taktung .projectArt {
-  --art-paper: #2b382e;
-  --art-ink: #ded1bc;
-}
-.taktung .readMore {
-  color: #172b20;
-  background: #d8a57b;
-}
-.taktung .projectArt {
-  grid-column: 1;
-  grid-row: 1;
-}
-.taktung .projectCopy {
-  grid-column: 2;
-  grid-row: 1;
-}
 .appBrand img {
   outline: 1px solid #152e4a15;
   outline-offset: 4px;
@@ -773,22 +747,6 @@
 }
 :global(:root[data-era="modern"]) .codable :is(.appBrand h3, h4) {
   font-weight: 600;
-}
-:global(:root[data-era="modern"]) .taktung {
-  --card-paper: #191f1d;
-  --card-ink: #f2efe6;
-  --card-muted: #bec4b8;
-  --card-line: #414a40;
-  --card-accent: #dfb48c;
-  --card-button-ink: #1d261c;
-}
-:global(:root[data-era="modern"]) .taktung :is(.appBrand h3, h4) {
-  --home-type: Georgia, "Times New Roman", serif;
-  --home-tracking: 0;
-  font-weight: 400;
-}
-:global(:root[data-era="modern"]) .taktung .projectArt {
-  --art-paper: #303b32;
 }
 
 .page .about {
@@ -1217,14 +1175,15 @@
     border-top: 0;
     padding-block: 15px;
   }
+  .appIndex a:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
   .appIndex a > span:first-child {
     font-size: 20px;
   }
   .project {
     grid-template-columns: 1fr;
   }
-  .taktung .projectArt,
-  .taktung .projectCopy,
   .paper .projectArt,
   .paper .projectCopy {
     grid-column: auto;

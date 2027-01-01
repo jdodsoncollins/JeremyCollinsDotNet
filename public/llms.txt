@@ -1,12 +1,12 @@
 # Jeremy Collins
 
-> Product engineer and builder at Webflow in the Greater Sacramento area. Makes Codable, Taktung, TabForge, and Paper & Grain for iPhone and iPad.
+> Product engineer and builder at Webflow in the Greater Sacramento area. Makes Codable, TabForge, and Paper & Grain for iPhone and iPad.
 
 Optional: [full summary](https://jeremycollins.net/llms-full.txt)
 
 ## About
 
-Jeremy Collins is a senior software engineer at Webflow. His recent work is growth engineering: billing, usage metering, paywalls, and customer-facing product. His independent apps include Codable for web development, Taktung for Vercel deployments, TabForge for typing code, and Paper & Grain for origami.
+Jeremy Collins is a senior software engineer at Webflow. His recent work is growth engineering: billing, usage metering, paywalls, and customer-facing product. His independent apps include Codable for web development, TabForge for typing code, and Paper & Grain for origami.
 
 ## FAQ
 
@@ -14,7 +14,6 @@ Jeremy Collins is a senior software engineer at Webflow. His recent work is grow
 - What is Codable? A free iOS app with Safari-native web developer tools: inspector, console, network monitor, scratchpad, and viewport tester. No ads or tracking.
 - Can Codable inspect Safari without a Mac? Yes. Its Safari extension provides element inspection, CSS editing, a console, Source, Resources and captured network activity on iPhone and iPad. It works in the current Safari tab; the companion app’s Resize and Scratchpad have separate browser contexts.
 - Does Codable provide every desktop debugging feature? No. Capture is bounded and can miss earlier output or inaccessible contexts. Source may show a fresh response or the live DOM. Use desktop remote inspection for breakpoints and deeper browser-level debugging.
-- What is Taktung? A free iOS app for Vercel deploy and incident ops. Site health, deploys, confirmed promote or rollback. Token stays on the phone. Not affiliated with Vercel.
 - What is TabForge? A free, open-source programming keyboard for iPhone and iPad with coding punctuation, indentation, snippets, and input profiles. No Full Access required.
 - What is Paper & Grain? A free, calm origami game for iPhone and iPad. Drag a corner or an edge to fold, snip with the scissors, and open the paper to see what you made, or start from six finished pieces. No timer or score. Requires iOS or iPadOS 26 or later. On iPhone Duo, close the phone to fold along the hinge (iOS 27.1 or later).
 - Where does Jeremy Collins work? Webflow.
@@ -26,13 +25,11 @@ Jeremy Collins is a senior software engineer at Webflow. His recent work is grow
 - [Resume PDF](https://jeremycollins.net/resume/jeremy-collins-resume.pdf)
 - [Codable](https://jeremycollins.net/codable): Safari developer tools, responsive testing, and JavaScript Scratchpad
 - [Codable Safari guides](https://jeremycollins.net/codable/guides): practical walkthroughs using the bundled local demo
-- [Taktung](https://jeremycollins.net/taktung): Vercel deployment status, logs, comparisons, and Field Log
 - [TabForge](https://jeremycollins.net/tabforge): programming keyboard for iPhone and iPad
 - [Paper & Grain](https://jeremycollins.net/paper-and-grain): a calm origami game with six Starting points
 - [Building a 1942 flight sim](https://jeremycollins.net/flight-sim): how an unreleased Spitfire sim for iPhone is being built from 1940s maps, with map and game comparisons
 - [Paper & Grain support](https://jeremycollins.net/paper-and-grain/support): gestures, saved work, and troubleshooting
 - [Codable privacy policy](https://jeremycollins.net/codable/privacy)
-- [Taktung privacy policy](https://jeremycollins.net/taktung/privacy)
 - [TabForge privacy policy](https://jeremycollins.net/tabforge/privacy)
 - [Paper & Grain privacy policy](https://jeremycollins.net/paper-and-grain/privacy)
 
@@ -47,7 +44,6 @@ Jeremy Collins is a senior software engineer at Webflow. His recent work is grow
 ## Apps
 
 - [Codable on the App Store](https://apps.apple.com/us/app/codable/id1324741659): Safari-native inspector, console, network monitor, scratchpad, and viewport tester for iOS
-- [Taktung on the App Store](https://apps.apple.com/us/app/taktung/id6805738660): Vercel deploy and incident ops on iPhone. Site health, deploys, confirmed promote or rollback
 - [TabForge on the App Store](https://apps.apple.com/us/app/tabforge-code-keyboard/id6824056795): free, open-source programming keyboard with punctuation, indentation, snippets, and input profiles
 - [Paper & Grain on the App Store](https://apps.apple.com/us/app/paper-grain/id6821361967): free, calm origami game with six Starting points
 

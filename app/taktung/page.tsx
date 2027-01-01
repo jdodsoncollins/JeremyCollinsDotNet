@@ -10,6 +10,8 @@ import { AppArrow } from "@/components/app-icons";
 import base from "@/app/app-pages.module.css";
 import styles from "@/app/taktung.module.css";
 
+// Kept for the App Store listing, which links to /taktung, /taktung/support, and
+// /taktung/privacy. Nothing else on the site links here on purpose.
 const app = APP_PRODUCTS.taktung;
 export const metadata: Metadata = {
   title: "Taktung — Vercel deployment status, logs & widgets",

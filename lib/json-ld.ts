@@ -21,7 +21,7 @@ export const personJsonLd = {
   email: "mailto:jeremy@jeremycollins.net",
   jobTitle: "Senior Software Engineer",
   description:
-    "Product engineer and builder at Webflow in the Greater Sacramento area. Makes Codable, Taktung, TabForge, and Paper & Grain for iPhone and iPad.",
+    "Product engineer and builder at Webflow in the Greater Sacramento area. Makes Codable, TabForge, and Paper & Grain for iPhone and iPad.",
   knowsLanguage: "en",
   address: {
     "@type": "PostalAddress",
@@ -62,7 +62,7 @@ export const websiteJsonLd = {
   name: "JeremyCollins.net",
   url: SITE,
   description:
-    "Personal site for Jeremy Collins: software engineer at Webflow and maker of Codable, Taktung, TabForge, and Paper & Grain.",
+    "Personal site for Jeremy Collins: software engineer at Webflow and maker of Codable, TabForge, and Paper & Grain.",
   inLanguage: "en-US",
   publisher: { "@id": personId },
   about: { "@id": personId },
@@ -163,7 +163,7 @@ export const faqJsonLd = {
       name: "Who is Jeremy Collins?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Jeremy Collins is a product engineer and builder at Webflow in the Greater Sacramento area. He works on growth engineering, billing, and usage metering, and makes Codable, Taktung, TabForge, and Paper & Grain for iPhone and iPad.",
+        text: "Jeremy Collins is a product engineer and builder at Webflow in the Greater Sacramento area. He works on growth engineering, billing, and usage metering, and makes Codable, TabForge, and Paper & Grain for iPhone and iPad.",
       },
     },
     {
@@ -172,14 +172,6 @@ export const faqJsonLd = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "Codable is a free iOS app with Safari-native web developer tools. Inspect HTML, styles, network requests, and console output. No ads, tracking, or paywall.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What is Taktung?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Taktung is a free iOS app for Vercel deploy and incident ops. See site health and the latest deploy, then promote or roll back after you confirm. A Vercel token stays on the phone. Not affiliated with Vercel.",
       },
     },
     {
@@ -215,7 +207,6 @@ export const homeJsonLd = {
     personJsonLd,
     websiteJsonLd,
     codableJsonLd,
-    taktungJsonLd,
     tabforgeJsonLd,
     paperAndGrainJsonLd,
     faqJsonLd,
@@ -267,7 +258,7 @@ export const taktungPrivacyJsonLd = {
   "@id": `${SITE}/taktung/privacy#page`,
   url: `${SITE}/taktung/privacy`,
   name: "Taktung Privacy Policy",
-  about: { "@id": taktungId },
+  about: taktungJsonLd,
   isPartOf: { "@id": websiteId },
 };
 

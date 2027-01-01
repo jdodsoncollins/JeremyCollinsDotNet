@@ -395,7 +395,6 @@ export default function TabForgePage() {
         <Link href="/">Made by Jeremy Collins</Link>
         <nav aria-label="Other apps">
           <Link href="/codable">Codable</Link>
-          <Link href="/taktung">Taktung</Link>
           <Link href="/paper-and-grain">Paper &amp; Grain</Link>
           <Link href="/flight-sim">1942 flight sim</Link>
         </nav>

@@ -465,7 +465,7 @@ try {
         `${selector} needs JavaScript to be visible`,
       );
   }
-  assert.equal(await plain.page.locator("[data-home-project]").count(), 4);
+  assert.equal(await plain.page.locator("[data-home-project]").count(), 3);
   await cleanStyles(plain.page);
   await plain.context.close();
   checks += 1;

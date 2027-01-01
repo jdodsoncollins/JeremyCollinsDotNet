@@ -17,7 +17,7 @@ Personal site for Jeremy Collins, focused on product engineering, independent so
 - Theme switcher for `1980s` (green-phosphor CRT), `Retro` (1990s), and `Modern` visual treatments.
 - Codable project screenshots with expandable lightbox behavior.
 - Codable privacy policy page.
-- Taktung privacy policy page.
+- Taktung page, support redirect, and privacy policy, kept only because the App Store listing links to them. The rest of the site does not link to or list them.
 - Source-controlled Markdown resume rendered at `/resume`.
 - Generated static PDF resume available at `/resume/jeremy-collins-resume.pdf`.
 - OAuth helpers:
