@@ -171,6 +171,30 @@
   );
 }
 
+/* Safari on iOS looks for anything pinned to a screen edge, and fills the area
+   behind its floating address bar with a solid color when it finds something.
+   On iOS the CRT layers therefore cover the page instead of the screen, so the
+   page keeps drawing behind the bar. Everywhere else they stay fixed. The tile
+   sizes keep the same pattern on a layer as tall as the whole page. */
+@supports (-webkit-touch-callout: none) {
+  :root[data-era="1980s"] [data-home-page] .hacf-scanlines,
+  :root[data-era="1980s"] [data-home-page] .hacf-grain {
+    position: absolute;
+  }
+
+  :root[data-era="1980s"] [data-home-page] .hacf-scanlines {
+    background-size: 100% 4px;
+  }
+
+  :root[data-era="1980s"] [data-home-page] .hacf-scanlines::before {
+    background-size: 100% 8px;
+  }
+
+  :root[data-era="1980s"] [data-home-page] .hacf-grain {
+    background-size: 100vmin 100vmin;
+  }
+}
+
 /* 1990s: pixel-art texture, beOS-like bevels, classic web color */
 :root[data-era="1990s"] [data-home-page] {
   background:
